@@ -1,0 +1,72 @@
+{
+  "features": [
+    {
+      "feature": "confidential_files_accessed",
+      "mean_abs_shap": 2.403520107269287
+    },
+    {
+      "feature": "off_hours_deviation",
+      "mean_abs_shap": 1.9823600053787231
+    },
+    {
+      "feature": "files_accessed",
+      "mean_abs_shap": 1.486590027809143
+    },
+    {
+      "feature": "file_downloads",
+      "mean_abs_shap": 0.8988900184631348
+    },
+    {
+      "feature": "data_transferred_mb",
+      "mean_abs_shap": 0.6716300249099731
+    },
+    {
+      "feature": "after_hours_login_count",
+      "mean_abs_shap": 0.45794999599456787
+    },
+    {
+      "feature": "after_hours_ratio",
+      "mean_abs_shap": 0.3850100040435791
+    },
+    {
+      "feature": "confidential_file_ratio",
+      "mean_abs_shap": 0.2786700129508972
+    },
+    {
+      "feature": "avg_login_hour",
+      "mean_abs_shap": 0.25641998648643494
+    },
+    {
+      "feature": "download_to_access_ratio",
+      "mean_abs_shap": 0.19338999688625336
+    },
+    {
+      "feature": "exfil_risk_composite",
+      "mean_abs_shap": 0.14439000189304352
+    },
+    {
+      "feature": "http_suspicious_domain_visits",
+      "mean_abs_shap": 0.10326000303030014
+    },
+    {
+      "feature": "attachment_per_email",
+      "mean_abs_shap": 0.0052200001664459705
+    },
+    {
+      "feature": "external_emails_sent",
+      "mean_abs_shap": 0.001769999973475933
+    },
+    {
+      "feature": "usb_connect_count",
+      "mean_abs_shap": 0.0
+    },
+    {
+      "feature": "email_attachments_count",
+      "mean_abs_shap": 0.0
+    }
+  ],
+  "saved_plots": [
+    "C:\\Users\\Avinash\\.gemini\\antigravity\\scratch\\sentinel_ai\\outputs\\plots\\shap_summary.png",
+    "C:\\Users\\Avinash\\.gemini\\antigravity\\scratch\\sentinel_ai\\outputs\\plots\\shap_bar_importance.png"
+  ]
+}

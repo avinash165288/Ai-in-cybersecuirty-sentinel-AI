@@ -1,0 +1,5 @@
+{
+  "ann_threshold": 0.225,
+  "lstm_threshold": 0.775,
+  "seq_len": 5
+}

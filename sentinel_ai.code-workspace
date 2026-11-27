@@ -1,0 +1,15 @@
+{
+  "folders": [
+    {
+      "name": "SENTINEL AI",
+      "path": "."
+    }
+  ],
+  "settings": {
+    "python.defaultInterpreterPath": "C:\\Users\\Avinash\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+    "python.testing.pytestEnabled": true,
+    "python.testing.pytestArgs": [
+      "tests"
+    ]
+  }
+}

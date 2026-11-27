@@ -1,0 +1,501 @@
+employee_id,date,department,role,login_count,after_hours_login_count,weekend_activity_flag,failed_login_attempts,avg_login_hour,session_duration_hours,files_accessed,confidential_files_accessed,file_downloads,usb_connect_count,external_emails_sent,email_attachments_count,data_transferred_mb,http_suspicious_domain_visits,dataset_source,is_synthetic_demo,threat_label,is_threat,threat_category
+EMP_0082,2025-02-05,Finance,Payroll Specialist,2,0,1,1,9.57,6.17,40,1,7,0,2,3,30.75,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0042,2025-02-22,Sales,Sales Analyst,2,0,0,4,12.46,5.99,44,19,8,0,1,0,21.2,0,SYNTHETIC_DEMONSTRATION,True,Suspicious,1,Unauthorized Confidential Access
+EMP_0124,2025-02-02,Operations,Operations Lead,1,0,0,0,6.83,5.6,10,0,3,0,0,0,7.24,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0025,2025-02-11,Engineering,Software Engineer,2,0,0,0,9.58,7.02,32,0,1,0,1,1,28.71,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0074,2025-02-21,HR,HR Coordinator,3,0,1,2,9.44,8.54,19,1,5,0,0,1,6.32,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0071,2025-02-22,Operations,Operations Lead,1,0,1,0,10.64,8.65,28,0,3,1,0,1,6.19,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0141,2025-02-22,Finance,Financial Analyst,3,1,0,0,10.74,4.74,25,1,4,0,0,1,25.14,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0015,2025-02-21,HR,HR Coordinator,4,5,0,6,8.56,7.71,46,33,5,0,0,5,57.1,0,SYNTHETIC_DEMONSTRATION,True,High Risk,1,Unauthorized Confidential Access
+EMP_0130,2025-02-23,Sales,Account Executive,2,0,0,1,9.43,8.83,34,0,106,3,0,1,419.87,0,SYNTHETIC_DEMONSTRATION,True,High Risk,1,Excessive Downloads
+EMP_0118,2025-02-19,Finance,Payroll Specialist,4,4,1,0,22.31,8.0,10,0,3,0,1,0,24.11,1,SYNTHETIC_DEMONSTRATION,True,Suspicious,1,Unusual Login Timing
+EMP_0087,2025-02-05,Finance,Financial Analyst,4,0,0,0,9.14,4.62,41,1,46,0,1,1,171.18,0,SYNTHETIC_DEMONSTRATION,True,Suspicious,1,Excessive Downloads
+EMP_0139,2025-02-15,IT_Admin,System Administrator,3,0,1,0,12.23,6.48,7,0,4,0,0,1,10.91,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0056,2025-02-21,Engineering,Software Engineer,1,1,1,1,7.98,5.35,48,1,33,0,0,0,191.6,0,SYNTHETIC_DEMONSTRATION,True,Suspicious,1,Excessive Downloads
+EMP_0128,2025-02-27,HR,HR Coordinator,2,0,0,1,12.55,6.99,44,2,8,0,0,1,5.71,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0093,2025-02-21,Engineering,Software Engineer,4,1,0,1,7.77,4.99,26,0,9,0,0,1,12.72,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0045,2025-02-28,IT_Admin,Support Engineer,4,0,0,3,9.89,6.89,37,20,10,0,1,1,21.9,0,SYNTHETIC_DEMONSTRATION,True,Suspicious,1,Unauthorized Confidential Access
+EMP_0043,2025-02-01,IT_Admin,System Administrator,2,1,0,0,6.0,6.3,33,2,4,1,0,0,23.51,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0128,2025-02-01,Engineering,Software Engineer,3,0,1,0,7.61,3.53,16,0,6,0,1,2,6.14,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0024,2025-02-05,HR,HR Coordinator,3,0,1,0,11.15,5.96,23,0,75,4,1,1,864.36,0,SYNTHETIC_DEMONSTRATION,True,High Risk,1,Excessive Downloads
+EMP_0053,2025-02-16,IT_Admin,Security Analyst,4,0,0,0,12.35,4.68,24,1,5,0,0,0,48.66,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0110,2025-02-09,Operations,Operations Analyst,3,0,0,0,7.92,6.21,31,1,10,0,1,0,28.88,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0031,2025-02-24,Finance,Payroll Specialist,2,1,0,0,8.76,3.5,38,1,8,0,1,0,41.19,1,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0127,2025-02-24,Sales,Sales Analyst,3,0,1,0,10.72,9.02,23,0,3,0,1,0,10.71,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0039,2025-02-01,Engineering,DevOps Engineer,2,0,1,0,11.61,7.39,32,2,9,0,0,2,41.27,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0077,2025-02-22,Operations,Operations Analyst,2,0,1,0,8.4,6.54,17,3,10,0,3,2,5.36,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0102,2025-02-15,Engineering,DevOps Engineer,4,2,0,1,8.94,5.05,24,2,3,8,8,4,811.7,3,SYNTHETIC_DEMONSTRATION,True,High Risk,1,Data Exfiltration
+EMP_0111,2025-02-17,Finance,Payroll Specialist,2,0,0,1,15.3,5.47,74,1,31,0,3,0,275.22,0,SYNTHETIC_DEMONSTRATION,True,Suspicious,1,Excessive Downloads
+EMP_0043,2025-02-02,Finance,Accountant,1,0,0,0,11.37,6.77,25,1,8,4,6,4,1099.45,2,SYNTHETIC_DEMONSTRATION,True,High Risk,1,Data Exfiltration
+EMP_0008,2025-02-02,Operations,Operations Lead,4,0,0,1,9.33,5.34,55,0,34,1,0,0,178.14,0,SYNTHETIC_DEMONSTRATION,True,Suspicious,1,Excessive Downloads
+EMP_0080,2025-02-08,Engineering,Software Engineer,4,0,0,0,9.76,7.37,7,0,2,0,1,0,15.17,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0106,2025-02-18,HR,HR Coordinator,4,0,0,0,11.73,4.15,24,1,2,0,1,0,38.31,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0130,2025-02-01,IT_Admin,System Administrator,1,0,1,1,11.23,5.53,29,2,7,0,1,0,36.31,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0059,2025-02-04,Sales,Account Executive,3,0,0,0,12.92,6.66,11,0,3,0,1,0,84.61,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0108,2025-02-28,Operations,Operations Analyst,2,0,0,5,7.7,7.12,26,17,3,1,1,0,27.21,0,SYNTHETIC_DEMONSTRATION,True,Suspicious,1,Unauthorized Confidential Access
+EMP_0097,2025-02-11,Finance,Accountant,4,1,0,0,8.94,6.76,5,0,4,0,1,0,4.53,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0091,2025-02-15,IT_Admin,Security Analyst,3,1,0,0,9.44,4.84,35,2,39,1,2,0,333.85,0,SYNTHETIC_DEMONSTRATION,True,Suspicious,1,Excessive Downloads
+EMP_0144,2025-02-03,IT_Admin,System Administrator,1,0,0,0,11.05,2.71,5,0,4,0,1,0,25.11,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0136,2025-02-13,Engineering,Software Engineer,3,0,0,0,9.99,6.15,36,4,4,0,0,2,14.49,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0116,2025-02-25,Finance,Financial Analyst,4,1,0,0,10.98,6.38,6,0,4,0,0,0,31.33,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0005,2025-02-11,Sales,Account Executive,4,0,0,5,6.44,5.63,18,10,6,0,2,0,32.19,0,SYNTHETIC_DEMONSTRATION,True,Suspicious,1,Unauthorized Confidential Access
+EMP_0149,2025-02-09,Finance,Financial Analyst,4,0,0,0,9.49,6.8,39,2,5,0,2,1,22.31,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0113,2025-02-19,Operations,Operations Analyst,1,4,1,6,10.27,5.69,49,25,8,0,2,0,26.18,0,SYNTHETIC_DEMONSTRATION,True,High Risk,1,Unauthorized Confidential Access
+EMP_0101,2025-02-05,HR,HR Coordinator,3,0,0,0,11.73,6.42,20,2,5,7,12,9,597.34,6,SYNTHETIC_DEMONSTRATION,True,High Risk,1,Data Exfiltration
+EMP_0143,2025-02-13,Finance,Payroll Specialist,2,0,0,1,11.43,2.41,36,1,6,0,2,2,43.78,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0073,2025-02-04,Operations,Operations Analyst,2,1,0,2,9.79,6.4,9,0,5,0,2,0,8.52,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0120,2025-02-19,Engineering,Software Engineer,1,0,0,1,10.65,8.57,55,2,33,1,0,1,271.54,0,SYNTHETIC_DEMONSTRATION,True,Suspicious,1,Excessive Downloads
+EMP_0066,2025-02-24,Finance,Payroll Specialist,1,2,0,4,12.46,7.31,30,21,9,1,1,0,26.62,0,SYNTHETIC_DEMONSTRATION,True,High Risk,1,Unauthorized Confidential Access
+EMP_0081,2025-02-19,Sales,Account Executive,1,0,0,0,6.01,4.59,27,2,4,0,1,0,4.05,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0099,2025-02-11,Sales,Sales Analyst,1,0,0,1,12.13,6.69,45,1,7,0,1,2,15.02,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0079,2025-02-10,IT_Admin,Security Analyst,2,0,0,0,10.5,6.86,10,0,3,0,2,1,44.97,1,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0027,2025-02-22,HR,HR Coordinator,3,0,0,0,7.55,5.32,26,0,3,0,0,1,17.31,1,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0150,2025-02-19,Finance,Financial Analyst,1,0,0,0,12.78,6.94,10,0,7,0,1,0,10.65,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0095,2025-02-15,HR,HR Coordinator,1,0,0,0,9.14,8.08,37,3,7,0,0,0,80.78,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0090,2025-02-07,Sales,Sales Analyst,2,0,0,0,8.53,7.39,12,1,5,0,1,0,52.19,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0025,2025-02-04,IT_Admin,System Administrator,2,0,0,1,11.85,6.51,32,2,9,0,1,2,2.18,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0143,2025-02-06,Finance,Payroll Specialist,4,0,0,4,10.95,3.53,22,11,3,0,1,0,36.37,0,SYNTHETIC_DEMONSTRATION,True,Suspicious,1,Unauthorized Confidential Access
+EMP_0107,2025-02-12,IT_Admin,System Administrator,4,0,0,1,8.6,6.97,19,1,6,7,9,4,853.96,6,SYNTHETIC_DEMONSTRATION,True,High Risk,1,Data Exfiltration
+EMP_0109,2025-02-03,Sales,Account Executive,1,0,0,0,7.95,8.59,44,3,12,0,0,0,21.66,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0040,2025-02-16,Operations,Operations Analyst,1,0,1,0,6.46,9.55,43,1,4,0,0,0,35.01,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0108,2025-02-27,Operations,Operations Analyst,3,0,0,1,8.5,10.0,37,1,6,0,0,0,33.91,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0108,2025-02-02,Sales,Account Executive,3,0,0,0,6.0,3.95,25,1,3,0,0,1,15.72,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0034,2025-02-26,Sales,Sales Analyst,3,0,0,1,13.77,6.84,37,2,7,0,0,0,19.87,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0023,2025-02-02,Sales,Account Executive,1,0,0,0,11.33,6.41,44,2,4,0,0,0,12.21,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0140,2025-02-18,IT_Admin,Security Analyst,3,1,0,1,12.85,6.79,37,1,52,0,0,0,224.48,0,SYNTHETIC_DEMONSTRATION,True,Suspicious,1,Excessive Downloads
+EMP_0093,2025-02-09,Operations,Operations Lead,4,0,0,1,12.36,8.36,34,1,5,6,12,6,845.6,3,SYNTHETIC_DEMONSTRATION,True,High Risk,1,Data Exfiltration
+EMP_0117,2025-02-22,HR,HR Coordinator,3,1,0,1,8.74,7.59,7,1,5,0,1,0,5.64,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0079,2025-02-18,Operations,Operations Analyst,3,0,1,0,6.0,6.82,39,0,5,0,0,0,6.62,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0128,2025-02-18,Sales,Sales Analyst,1,0,0,0,8.06,6.1,21,0,4,8,9,6,579.75,4,SYNTHETIC_DEMONSTRATION,True,High Risk,1,Data Exfiltration
+EMP_0128,2025-02-05,IT_Admin,System Administrator,1,0,0,0,10.58,8.24,15,0,4,0,3,1,6.19,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0119,2025-02-03,Sales,Sales Analyst,2,0,0,0,12.54,5.88,39,3,7,2,1,1,24.03,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0091,2025-02-22,HR,Recruiter,4,2,0,0,9.75,3.29,14,1,2,0,1,0,33.52,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0009,2025-02-10,Finance,Payroll Specialist,2,0,0,0,7.44,5.24,17,0,3,4,6,4,1049.4,6,SYNTHETIC_DEMONSTRATION,True,High Risk,1,Data Exfiltration
+EMP_0063,2025-02-13,Engineering,DevOps Engineer,2,1,0,0,11.41,3.79,44,0,3,0,2,2,16.92,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0067,2025-02-18,Sales,Account Executive,1,0,0,0,13.15,7.11,11,0,5,0,1,1,33.22,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0150,2025-02-21,Finance,Accountant,2,0,0,0,8.1,5.94,33,0,6,0,1,1,23.77,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0061,2025-02-18,Finance,Financial Analyst,3,1,0,0,12.42,3.33,24,0,2,0,2,1,12.8,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0034,2025-02-09,HR,HR Coordinator,2,0,0,1,10.28,7.93,21,4,3,0,3,2,33.64,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0099,2025-02-25,Engineering,DevOps Engineer,2,1,0,0,7.97,6.95,45,2,6,3,12,5,541.6,3,SYNTHETIC_DEMONSTRATION,True,High Risk,1,Data Exfiltration
+EMP_0067,2025-02-06,HR,Recruiter,1,0,1,1,7.41,7.38,32,0,3,1,0,0,12.81,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0053,2025-02-20,Operations,Operations Analyst,4,0,0,0,6.95,7.5,9,0,2,0,2,0,10.73,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0031,2025-02-15,HR,HR Coordinator,1,0,0,0,8.05,5.2,22,2,3,0,4,2,12.27,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0146,2025-02-17,Finance,Accountant,3,0,0,0,10.09,4.05,43,2,3,1,0,1,7.93,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0051,2025-02-06,Operations,Operations Lead,4,0,0,0,6.59,4.85,40,0,7,1,0,1,16.17,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0005,2025-02-05,Sales,Account Executive,1,0,0,0,9.73,5.65,22,1,3,0,1,1,16.42,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0115,2025-02-15,Finance,Accountant,3,0,1,1,10.66,7.94,15,0,6,0,0,1,8.26,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0108,2025-02-20,HR,HR Coordinator,2,2,0,7,13.38,6.49,40,28,8,0,0,2,34.04,0,SYNTHETIC_DEMONSTRATION,True,High Risk,1,Unauthorized Confidential Access
+EMP_0136,2025-02-27,IT_Admin,System Administrator,2,0,0,0,8.67,3.72,15,1,4,0,0,0,26.93,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0029,2025-02-12,HR,Recruiter,2,1,0,0,10.96,5.64,45,0,35,0,0,0,194.66,0,SYNTHETIC_DEMONSTRATION,True,Suspicious,1,Excessive Downloads
+EMP_0140,2025-02-23,IT_Admin,Support Engineer,2,0,1,0,10.52,8.04,19,0,9,1,2,1,16.06,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0059,2025-02-14,Operations,Operations Analyst,4,0,0,0,12.02,6.56,44,1,6,0,1,0,13.21,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0039,2025-02-06,Sales,Sales Analyst,2,0,0,1,10.7,7.72,14,0,84,5,1,1,836.84,0,SYNTHETIC_DEMONSTRATION,True,High Risk,1,Excessive Downloads
+EMP_0072,2025-02-20,HR,HR Coordinator,2,0,0,0,12.8,7.34,34,3,4,0,1,0,26.26,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0105,2025-02-08,Operations,Operations Lead,1,0,0,0,8.2,3.07,31,2,4,0,0,0,23.07,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0090,2025-02-18,HR,Recruiter,1,0,0,0,11.41,8.15,19,1,6,0,1,1,11.95,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0047,2025-02-20,Engineering,DevOps Engineer,3,1,1,0,11.36,10.0,43,2,46,0,2,0,174.78,0,SYNTHETIC_DEMONSTRATION,True,Suspicious,1,Excessive Downloads
+EMP_0066,2025-02-24,Finance,Financial Analyst,3,0,0,1,11.55,1.91,40,1,6,0,0,0,32.68,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0032,2025-02-15,IT_Admin,Security Analyst,4,0,0,0,10.45,0.69,18,0,6,0,1,1,28.71,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0079,2025-02-08,Sales,Sales Analyst,2,0,0,3,9.59,5.32,27,9,7,0,1,1,15.95,0,SYNTHETIC_DEMONSTRATION,True,Suspicious,1,Unauthorized Confidential Access
+EMP_0021,2025-02-24,IT_Admin,Security Analyst,2,0,0,0,6.0,8.85,28,1,3,0,2,1,65.6,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0090,2025-02-04,IT_Admin,Security Analyst,1,1,0,0,13.2,7.55,30,2,8,1,1,0,49.18,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0011,2025-02-24,Finance,Payroll Specialist,4,0,0,0,9.49,1.81,9,0,10,0,1,0,25.71,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0119,2025-02-11,Operations,Operations Lead,1,0,0,0,12.16,6.71,16,1,4,1,0,1,6.34,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0008,2025-02-06,Operations,Operations Analyst,3,0,0,0,9.64,8.99,18,0,5,0,1,2,5.26,1,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0150,2025-02-07,Finance,Payroll Specialist,4,2,1,0,21.63,10.0,13,1,6,0,1,0,4.34,0,SYNTHETIC_DEMONSTRATION,True,Suspicious,1,Unusual Login Timing
+EMP_0001,2025-02-13,IT_Admin,System Administrator,4,0,0,0,10.86,7.25,20,1,4,1,1,0,18.33,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0102,2025-02-17,Operations,Operations Lead,1,0,0,0,11.73,4.83,26,1,5,0,1,1,67.85,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0131,2025-02-10,HR,HR Coordinator,3,0,0,0,9.03,6.22,9,1,6,0,0,0,18.99,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0080,2025-02-14,HR,HR Coordinator,1,0,0,0,12.29,4.64,21,0,7,0,1,1,18.42,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0093,2025-02-06,HR,Recruiter,1,0,0,1,10.29,8.59,25,0,6,0,1,1,10.46,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0085,2025-02-23,HR,Recruiter,3,0,0,1,10.37,8.74,34,2,10,0,1,0,51.58,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0073,2025-02-15,IT_Admin,Support Engineer,3,0,0,0,9.42,2.86,28,1,7,0,0,1,10.45,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0145,2025-02-07,Finance,Payroll Specialist,1,1,0,0,12.61,5.61,40,1,9,0,1,0,22.87,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0014,2025-02-09,HR,Recruiter,2,0,0,1,8.8,5.57,5,0,4,6,7,8,860.24,6,SYNTHETIC_DEMONSTRATION,True,High Risk,1,Data Exfiltration
+EMP_0045,2025-02-23,Engineering,DevOps Engineer,1,2,1,0,23.77,3.04,45,1,9,1,0,0,51.88,0,SYNTHETIC_DEMONSTRATION,True,Suspicious,1,Unusual Login Timing
+EMP_0069,2025-02-21,HR,Recruiter,1,0,0,0,10.43,6.49,35,0,3,0,1,1,87.62,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0005,2025-02-15,HR,Recruiter,1,4,1,0,3.47,10.0,28,1,2,0,0,1,13.79,0,SYNTHETIC_DEMONSTRATION,True,Suspicious,1,Unusual Login Timing
+EMP_0148,2025-02-06,HR,Recruiter,3,1,0,0,11.94,4.95,44,2,5,0,2,1,165.31,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0116,2025-02-24,Sales,Account Executive,2,0,0,0,12.33,6.89,8,0,8,0,0,1,12.0,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0038,2025-02-12,Finance,Payroll Specialist,2,1,1,0,6.37,6.7,22,0,4,0,0,1,39.43,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0014,2025-02-05,Finance,Accountant,4,0,0,1,6.87,10.0,35,4,5,1,2,2,12.75,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0002,2025-02-20,Sales,Account Executive,2,0,0,0,8.56,9.04,27,0,5,0,1,2,4.6,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0049,2025-02-19,Finance,Payroll Specialist,1,1,0,1,10.99,6.75,10,1,7,0,0,0,12.05,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0028,2025-02-27,Engineering,QA Analyst,1,0,0,0,9.08,3.67,45,1,9,0,0,1,8.88,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0071,2025-02-22,Operations,Operations Analyst,1,0,0,0,11.8,6.7,7,0,5,0,0,1,74.75,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0108,2025-02-18,Sales,Account Executive,2,3,0,0,1.15,8.3,15,0,5,0,0,2,25.62,0,SYNTHETIC_DEMONSTRATION,True,Suspicious,1,Unusual Login Timing
+EMP_0121,2025-02-13,Engineering,Software Engineer,3,0,0,0,10.84,4.79,31,1,6,0,1,0,23.99,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0059,2025-02-25,Finance,Financial Analyst,2,0,0,5,14.86,7.68,33,17,9,0,2,0,12.76,0,SYNTHETIC_DEMONSTRATION,True,Suspicious,1,Unauthorized Confidential Access
+EMP_0041,2025-02-26,HR,Recruiter,2,2,1,0,21.76,6.22,44,4,7,1,0,1,55.02,0,SYNTHETIC_DEMONSTRATION,True,Suspicious,1,Unusual Login Timing
+EMP_0142,2025-02-14,HR,Recruiter,2,0,0,0,10.05,5.39,35,1,2,0,2,1,24.66,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0010,2025-02-06,Engineering,Software Engineer,1,2,1,0,22.93,4.66,18,1,3,0,0,1,7.93,1,SYNTHETIC_DEMONSTRATION,True,Suspicious,1,Unusual Login Timing
+EMP_0149,2025-02-03,Operations,Operations Lead,2,0,0,1,9.16,7.61,45,1,0,0,1,0,10.48,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0027,2025-02-20,Engineering,QA Analyst,1,0,0,3,8.55,3.95,23,9,3,1,4,0,12.2,0,SYNTHETIC_DEMONSTRATION,True,Suspicious,1,Unauthorized Confidential Access
+EMP_0078,2025-02-05,Engineering,QA Analyst,3,0,0,0,10.71,5.48,11,0,6,0,1,0,16.27,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0072,2025-02-24,Finance,Financial Analyst,1,0,0,1,8.96,4.55,16,0,8,3,6,8,457.42,2,SYNTHETIC_DEMONSTRATION,True,High Risk,1,Data Exfiltration
+EMP_0097,2025-02-24,IT_Admin,System Administrator,1,0,0,0,12.32,3.86,12,1,5,0,0,0,45.45,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0074,2025-02-14,Operations,Operations Lead,3,0,0,0,7.57,8.37,27,1,4,1,0,2,6.28,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0073,2025-02-08,Operations,Operations Lead,1,1,0,0,11.68,7.84,12,0,95,2,2,1,866.49,0,SYNTHETIC_DEMONSTRATION,True,High Risk,1,Excessive Downloads
+EMP_0004,2025-02-10,Sales,Account Executive,2,0,0,1,10.86,9.1,20,1,3,0,2,0,4.33,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0092,2025-02-01,HR,HR Coordinator,3,0,0,0,12.81,4.87,27,1,5,0,1,1,19.13,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0128,2025-02-02,Operations,Operations Analyst,2,0,0,1,11.61,4.38,44,2,6,0,1,0,15.63,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0043,2025-02-25,Operations,Operations Analyst,2,1,0,0,10.24,6.14,42,0,3,0,0,1,37.01,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0048,2025-02-08,IT_Admin,Security Analyst,1,0,0,0,10.33,6.96,21,1,4,0,0,0,19.21,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0058,2025-02-09,Sales,Account Executive,4,1,0,0,10.45,5.74,19,1,2,0,4,1,11.76,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0020,2025-02-07,Sales,Sales Analyst,1,0,0,1,8.11,7.25,49,1,46,0,0,1,304.09,0,SYNTHETIC_DEMONSTRATION,True,Suspicious,1,Excessive Downloads
+EMP_0108,2025-02-28,Sales,Sales Analyst,4,1,0,0,10.22,5.99,44,2,11,0,1,1,20.85,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0025,2025-02-28,IT_Admin,Support Engineer,1,0,0,0,10.12,3.35,5,0,4,1,1,0,6.65,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0059,2025-02-04,Engineering,Software Engineer,1,0,0,4,9.59,8.17,21,12,10,0,0,1,7.61,0,SYNTHETIC_DEMONSTRATION,True,Suspicious,1,Unauthorized Confidential Access
+EMP_0141,2025-02-22,Sales,Account Executive,2,0,0,3,12.84,7.34,41,24,6,0,4,0,19.14,0,SYNTHETIC_DEMONSTRATION,True,Suspicious,1,Unauthorized Confidential Access
+EMP_0134,2025-02-22,Finance,Accountant,1,0,0,0,7.55,3.43,5,0,6,0,2,2,11.95,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0042,2025-02-27,Engineering,DevOps Engineer,3,0,1,1,12.05,5.75,31,0,3,0,0,0,76.81,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0032,2025-02-22,HR,Recruiter,2,0,1,0,10.06,5.1,14,1,5,0,1,1,10.59,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0074,2025-02-17,Engineering,DevOps Engineer,2,0,1,0,9.34,5.17,34,0,5,0,0,1,33.65,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0023,2025-02-16,Finance,Accountant,1,0,0,0,12.58,4.94,8,0,14,0,0,3,76.08,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0067,2025-02-22,Engineering,Software Engineer,4,0,0,1,13.06,6.66,37,0,4,0,1,0,25.84,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0149,2025-02-19,IT_Admin,System Administrator,4,0,0,0,11.25,7.22,11,0,2,0,1,1,14.03,1,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0126,2025-02-03,Sales,Account Executive,4,0,1,0,6.32,3.82,25,2,5,0,0,0,16.68,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0047,2025-02-21,Operations,Operations Lead,3,0,0,0,10.36,4.79,8,0,1,0,3,0,60.92,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0005,2025-02-22,IT_Admin,System Administrator,2,0,0,1,10.34,5.4,27,1,7,0,0,0,56.8,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0106,2025-02-01,Sales,Account Executive,2,0,0,0,9.91,3.91,31,0,4,0,0,1,36.61,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0094,2025-02-15,IT_Admin,Support Engineer,1,0,0,0,11.12,6.07,11,0,3,1,0,1,13.72,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0100,2025-02-13,Engineering,DevOps Engineer,3,1,1,2,10.1,5.63,39,1,5,0,0,2,50.35,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0106,2025-02-02,Engineering,DevOps Engineer,3,0,0,1,9.78,5.61,58,1,53,0,1,0,227.54,0,SYNTHETIC_DEMONSTRATION,True,Suspicious,1,Excessive Downloads
+EMP_0009,2025-02-12,Operations,Operations Lead,2,0,0,0,8.58,7.26,19,0,4,1,0,3,5.09,2,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0056,2025-02-03,IT_Admin,System Administrator,1,0,0,0,11.0,4.18,33,0,4,0,0,0,9.16,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0097,2025-02-21,Operations,Operations Lead,1,0,1,0,7.0,3.74,14,3,4,0,0,0,5.61,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0063,2025-02-09,HR,HR Coordinator,2,0,0,2,9.71,5.63,30,11,3,0,1,0,37.79,0,SYNTHETIC_DEMONSTRATION,True,Suspicious,1,Unauthorized Confidential Access
+EMP_0079,2025-02-08,IT_Admin,Support Engineer,2,0,0,3,11.14,6.32,43,23,4,0,0,1,19.21,0,SYNTHETIC_DEMONSTRATION,True,Suspicious,1,Unauthorized Confidential Access
+EMP_0091,2025-02-12,Operations,Operations Lead,2,0,0,0,8.94,4.71,20,1,8,0,1,2,25.79,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0033,2025-02-17,Engineering,Software Engineer,4,0,0,0,8.96,4.18,21,0,6,0,0,2,24.6,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0090,2025-02-25,Finance,Accountant,3,0,0,0,12.53,6.85,42,0,9,0,1,0,12.0,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0104,2025-02-23,IT_Admin,Security Analyst,3,2,0,4,14.6,6.17,31,25,2,0,3,1,21.09,0,SYNTHETIC_DEMONSTRATION,True,High Risk,1,Unauthorized Confidential Access
+EMP_0137,2025-02-18,IT_Admin,System Administrator,2,0,0,0,11.38,6.02,21,0,5,0,0,0,17.71,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0136,2025-02-08,IT_Admin,Support Engineer,4,2,0,1,12.42,7.75,57,3,60,0,0,0,308.97,0,SYNTHETIC_DEMONSTRATION,True,Suspicious,1,Excessive Downloads
+EMP_0084,2025-02-16,Engineering,DevOps Engineer,1,0,1,0,11.75,1.85,41,2,3,0,0,1,49.48,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0070,2025-02-16,Finance,Financial Analyst,2,1,0,0,10.02,8.02,7,0,5,1,2,0,17.87,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0134,2025-02-15,Operations,Operations Analyst,4,0,0,0,9.97,3.08,64,0,59,0,1,0,170.78,1,SYNTHETIC_DEMONSTRATION,True,Suspicious,1,Excessive Downloads
+EMP_0032,2025-02-17,Sales,Sales Analyst,3,0,0,1,8.71,4.27,8,0,4,0,1,1,14.97,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0067,2025-02-22,Engineering,QA Analyst,3,0,1,0,8.51,6.71,13,0,6,0,1,2,31.28,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0093,2025-02-20,Sales,Account Executive,1,1,0,1,13.45,7.18,6,0,2,0,2,1,61.94,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0143,2025-02-20,Finance,Financial Analyst,1,0,0,0,8.5,4.31,19,1,4,0,0,3,5.0,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0022,2025-02-27,HR,Recruiter,3,1,0,0,11.94,4.99,23,0,3,0,0,1,14.74,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0088,2025-02-16,Operations,Operations Analyst,2,0,0,1,9.38,9.25,11,0,6,0,3,0,48.28,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0022,2025-02-07,Engineering,DevOps Engineer,2,3,1,0,21.52,6.79,30,2,2,0,0,0,9.41,0,SYNTHETIC_DEMONSTRATION,True,Suspicious,1,Unusual Login Timing
+EMP_0043,2025-02-16,HR,HR Coordinator,4,1,0,0,7.82,8.95,41,1,2,0,2,0,18.82,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0015,2025-02-26,Sales,Account Executive,3,0,0,2,7.9,6.36,44,24,3,0,1,0,14.94,0,SYNTHETIC_DEMONSTRATION,True,Suspicious,1,Unauthorized Confidential Access
+EMP_0150,2025-02-14,Engineering,Software Engineer,1,0,0,0,13.74,7.78,6,1,7,0,1,2,23.24,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0037,2025-02-16,Finance,Accountant,1,0,0,0,7.67,6.11,74,1,52,1,0,0,121.19,0,SYNTHETIC_DEMONSTRATION,True,Suspicious,1,Excessive Downloads
+EMP_0022,2025-02-10,IT_Admin,Support Engineer,4,1,0,0,8.81,4.39,74,2,39,0,1,0,223.37,0,SYNTHETIC_DEMONSTRATION,True,Suspicious,1,Excessive Downloads
+EMP_0006,2025-02-18,Operations,Operations Lead,1,2,0,8,11.05,6.23,57,33,4,0,1,0,12.67,0,SYNTHETIC_DEMONSTRATION,True,High Risk,1,Unauthorized Confidential Access
+EMP_0124,2025-02-04,Operations,Operations Analyst,3,1,0,0,8.57,6.74,17,0,8,1,1,1,28.28,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0098,2025-02-17,Engineering,QA Analyst,2,0,0,0,9.24,2.33,20,1,3,1,0,1,32.6,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0094,2025-02-24,Finance,Accountant,3,0,0,1,9.62,3.07,31,2,3,0,0,0,23.36,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0041,2025-02-09,IT_Admin,System Administrator,3,0,0,0,10.93,4.55,19,3,6,0,0,2,44.52,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0132,2025-02-23,Sales,Sales Analyst,4,0,0,0,11.78,3.94,21,0,2,0,1,0,23.18,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0129,2025-02-23,Engineering,QA Analyst,4,1,0,1,10.82,6.99,22,1,7,0,2,0,13.92,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0086,2025-02-02,Finance,Accountant,2,0,0,0,11.94,5.55,23,0,5,0,1,0,14.22,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0103,2025-02-17,Operations,Operations Analyst,2,1,0,0,8.19,10.0,35,0,3,0,0,0,11.49,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0082,2025-02-08,Operations,Operations Lead,4,0,0,0,6.0,4.32,13,0,7,0,1,0,28.26,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0099,2025-02-13,IT_Admin,Security Analyst,1,0,1,0,6.95,5.55,36,1,9,0,0,1,38.06,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0062,2025-02-09,IT_Admin,Support Engineer,4,0,0,5,8.78,3.89,44,14,8,0,1,1,24.9,0,SYNTHETIC_DEMONSTRATION,True,Suspicious,1,Unauthorized Confidential Access
+EMP_0112,2025-02-08,IT_Admin,Support Engineer,1,0,0,0,8.43,5.15,29,0,2,0,0,1,24.48,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0121,2025-02-26,IT_Admin,System Administrator,2,0,0,0,14.68,2.17,8,0,4,0,1,0,24.58,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0088,2025-02-18,Finance,Accountant,2,0,0,0,7.34,9.41,14,0,5,0,1,2,72.29,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0076,2025-02-26,Engineering,Software Engineer,1,0,0,0,8.5,3.85,45,3,7,0,1,0,36.11,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0029,2025-02-12,Engineering,QA Analyst,2,0,0,4,10.25,7.18,38,24,5,0,1,1,3.05,0,SYNTHETIC_DEMONSTRATION,True,Suspicious,1,Unauthorized Confidential Access
+EMP_0104,2025-02-06,Engineering,DevOps Engineer,1,1,0,1,9.29,5.76,31,0,6,0,1,0,9.0,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0048,2025-02-16,HR,HR Coordinator,1,0,1,0,10.25,5.62,11,1,7,0,0,0,10.01,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0034,2025-02-18,HR,HR Coordinator,4,0,0,0,7.5,4.04,18,0,6,0,0,2,17.51,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0143,2025-02-22,Operations,Operations Lead,1,0,0,0,11.43,8.46,44,3,52,0,1,1,321.13,0,SYNTHETIC_DEMONSTRATION,True,Suspicious,1,Excessive Downloads
+EMP_0084,2025-02-05,Finance,Financial Analyst,1,0,0,1,12.59,6.78,17,3,3,0,0,1,5.28,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0063,2025-02-17,Sales,Account Executive,2,1,0,0,12.97,6.84,10,0,5,0,0,0,32.69,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0103,2025-02-24,IT_Admin,Security Analyst,4,0,0,0,7.98,5.6,43,1,10,0,2,0,27.44,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0050,2025-02-14,IT_Admin,System Administrator,4,1,1,1,9.51,7.61,35,1,5,0,0,2,37.52,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0080,2025-02-17,IT_Admin,Support Engineer,3,0,0,1,11.97,4.8,7,1,7,0,0,0,19.26,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0146,2025-02-15,HR,HR Coordinator,4,1,0,0,10.95,2.95,45,1,6,0,0,0,20.59,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0056,2025-02-05,IT_Admin,Security Analyst,3,0,1,1,9.61,6.84,5,0,7,0,1,0,11.61,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0066,2025-02-03,Operations,Operations Lead,2,0,1,0,7.33,9.85,43,3,3,0,0,0,9.42,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0149,2025-02-13,IT_Admin,Security Analyst,4,0,0,0,9.44,5.73,10,0,4,0,1,0,33.89,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0020,2025-02-26,Engineering,DevOps Engineer,2,0,0,0,10.73,6.35,13,1,7,0,1,0,47.62,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0101,2025-02-27,Finance,Accountant,3,3,0,9,10.29,8.64,43,28,6,0,1,0,4.43,0,SYNTHETIC_DEMONSTRATION,True,High Risk,1,Unauthorized Confidential Access
+EMP_0082,2025-02-02,Sales,Sales Analyst,3,0,0,0,12.99,3.07,35,1,102,2,0,0,537.64,0,SYNTHETIC_DEMONSTRATION,True,High Risk,1,Excessive Downloads
+EMP_0093,2025-02-25,Finance,Payroll Specialist,4,0,0,1,9.76,6.65,18,1,6,0,2,1,11.35,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0089,2025-02-17,Sales,Sales Analyst,2,0,0,0,12.22,6.9,7,0,9,0,3,2,22.48,1,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0047,2025-02-09,Finance,Accountant,2,0,0,1,7.69,7.08,15,0,3,0,2,1,36.33,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0051,2025-02-01,HR,HR Coordinator,1,0,0,0,9.26,5.41,6,0,4,0,0,0,42.17,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0024,2025-02-23,Finance,Payroll Specialist,1,0,0,1,11.44,6.92,19,2,8,0,0,1,19.67,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0078,2025-02-19,Finance,Payroll Specialist,2,0,0,0,8.52,6.24,16,1,6,7,6,8,513.11,6,SYNTHETIC_DEMONSTRATION,True,High Risk,1,Data Exfiltration
+EMP_0068,2025-02-15,Finance,Accountant,3,1,0,0,10.14,5.18,8,0,2,0,0,3,22.42,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0004,2025-02-13,HR,Recruiter,3,0,0,0,13.76,7.55,14,0,3,1,0,0,44.43,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0086,2025-02-11,Finance,Accountant,3,0,1,1,8.34,5.72,30,1,5,0,2,1,36.06,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0083,2025-02-09,Sales,Account Executive,2,0,1,1,11.75,8.52,6,0,5,0,0,2,12.17,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0030,2025-02-07,Finance,Financial Analyst,4,0,0,1,8.32,4.99,35,3,1,0,1,0,50.88,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0086,2025-02-09,Engineering,QA Analyst,4,0,0,0,13.72,4.35,13,0,5,0,2,1,27.04,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0008,2025-02-26,Engineering,DevOps Engineer,4,0,1,0,8.44,7.34,29,1,6,0,0,0,16.39,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0148,2025-02-25,Finance,Payroll Specialist,3,0,1,0,11.65,4.82,52,0,60,0,0,2,145.68,0,SYNTHETIC_DEMONSTRATION,True,Suspicious,1,Excessive Downloads
+EMP_0103,2025-02-11,Finance,Accountant,1,0,0,1,9.88,3.66,19,0,2,0,1,2,9.82,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0082,2025-02-24,Operations,Operations Analyst,3,0,0,0,13.54,9.29,42,1,3,0,0,2,29.81,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0034,2025-02-28,Finance,Payroll Specialist,1,0,0,0,11.22,8.61,10,0,6,0,2,0,27.39,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0055,2025-02-20,Finance,Financial Analyst,3,0,1,1,10.33,6.51,36,1,6,1,2,1,21.78,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0052,2025-02-27,Operations,Operations Lead,4,2,0,0,9.99,6.02,44,2,3,0,0,0,27.71,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0020,2025-02-25,Sales,Account Executive,4,0,0,0,12.08,6.18,19,0,2,0,1,0,81.43,1,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0114,2025-02-22,Operations,Operations Lead,4,1,0,0,11.4,5.21,48,0,27,0,1,1,228.44,0,SYNTHETIC_DEMONSTRATION,True,Suspicious,1,Excessive Downloads
+EMP_0094,2025-02-16,Finance,Accountant,3,0,0,0,9.14,9.61,48,1,54,0,0,1,263.34,0,SYNTHETIC_DEMONSTRATION,True,Suspicious,1,Excessive Downloads
+EMP_0067,2025-02-16,HR,HR Coordinator,4,0,0,4,8.21,6.61,31,17,5,1,0,0,13.87,0,SYNTHETIC_DEMONSTRATION,True,Suspicious,1,Unauthorized Confidential Access
+EMP_0066,2025-02-05,Engineering,Software Engineer,3,0,0,0,12.49,3.8,6,0,3,0,0,0,4.83,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0082,2025-02-01,Finance,Payroll Specialist,1,0,0,1,8.73,5.97,17,0,6,0,0,1,12.47,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0072,2025-02-05,Sales,Account Executive,4,1,0,4,11.37,6.1,24,13,3,0,3,0,19.21,0,SYNTHETIC_DEMONSTRATION,True,Suspicious,1,Unauthorized Confidential Access
+EMP_0098,2025-02-07,Operations,Operations Analyst,3,0,0,0,10.98,10.0,65,1,38,0,0,0,186.76,0,SYNTHETIC_DEMONSTRATION,True,Suspicious,1,Excessive Downloads
+EMP_0047,2025-02-21,IT_Admin,Security Analyst,2,0,0,0,10.88,5.51,17,0,4,0,0,1,23.61,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0054,2025-02-23,Operations,Operations Lead,4,5,0,4,9.04,5.7,59,38,4,0,2,3,19.75,0,SYNTHETIC_DEMONSTRATION,True,High Risk,1,Unauthorized Confidential Access
+EMP_0078,2025-02-21,Operations,Operations Lead,3,0,1,0,9.63,8.58,28,2,3,0,0,0,13.44,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0150,2025-02-22,Sales,Sales Analyst,3,0,0,1,10.94,9.75,41,3,60,5,3,0,767.55,0,SYNTHETIC_DEMONSTRATION,True,High Risk,1,Excessive Downloads
+EMP_0128,2025-02-24,Operations,Operations Lead,2,0,0,0,8.47,7.49,7,0,1,0,2,1,15.87,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0002,2025-02-27,HR,Recruiter,4,0,0,0,11.99,7.26,22,0,4,0,0,0,32.75,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0093,2025-02-02,Finance,Payroll Specialist,4,0,0,0,8.42,8.09,7,0,5,0,0,2,6.54,1,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0020,2025-02-15,IT_Admin,Support Engineer,3,0,0,1,10.55,5.84,32,2,0,0,0,1,11.02,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0050,2025-02-21,HR,Recruiter,1,0,0,0,9.24,6.53,16,0,4,0,0,1,24.05,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0085,2025-02-11,HR,Recruiter,4,4,1,0,3.49,6.94,13,0,1,1,1,2,5.12,0,SYNTHETIC_DEMONSTRATION,True,Suspicious,1,Unusual Login Timing
+EMP_0017,2025-02-12,Sales,Account Executive,1,0,0,0,10.98,5.66,45,1,7,0,0,0,13.11,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0042,2025-02-05,IT_Admin,Support Engineer,4,2,0,0,11.44,7.36,23,0,3,0,0,1,29.94,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0124,2025-02-19,Operations,Operations Analyst,2,0,0,0,11.79,6.72,13,0,4,1,1,0,6.7,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0068,2025-02-04,Finance,Payroll Specialist,4,0,1,1,12.23,7.98,31,3,5,1,1,0,11.28,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0070,2025-02-03,Operations,Operations Lead,3,1,1,3,9.33,9.8,28,12,2,0,0,1,27.88,0,SYNTHETIC_DEMONSTRATION,True,Suspicious,1,Unauthorized Confidential Access
+EMP_0011,2025-02-10,Engineering,QA Analyst,4,2,0,1,13.55,6.84,25,4,6,0,1,1,17.06,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0068,2025-02-13,Finance,Payroll Specialist,2,1,0,0,10.35,5.34,39,2,5,0,0,1,24.42,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0021,2025-02-18,Finance,Payroll Specialist,2,0,0,0,6.32,5.51,24,1,13,0,1,1,66.18,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0022,2025-02-04,Engineering,DevOps Engineer,4,0,0,0,8.96,5.07,40,4,5,0,2,1,20.47,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0064,2025-02-01,Engineering,QA Analyst,2,0,0,0,13.82,5.92,10,1,4,0,1,2,13.52,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0089,2025-02-13,IT_Admin,Support Engineer,2,0,0,0,7.88,6.22,43,2,5,0,0,0,18.85,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0109,2025-02-23,HR,HR Coordinator,3,0,0,0,13.49,7.95,29,1,7,7,12,8,777.63,2,SYNTHETIC_DEMONSTRATION,True,High Risk,1,Data Exfiltration
+EMP_0038,2025-02-03,Operations,Operations Lead,3,0,0,0,8.04,7.98,19,1,7,0,0,0,95.46,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0007,2025-02-26,IT_Admin,Support Engineer,4,2,0,2,9.19,6.7,39,23,4,0,1,2,54.84,0,SYNTHETIC_DEMONSTRATION,True,Suspicious,1,Unauthorized Confidential Access
+EMP_0023,2025-02-07,Engineering,Software Engineer,1,0,0,0,11.48,6.22,13,0,6,0,0,1,16.33,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0066,2025-02-24,Finance,Financial Analyst,2,3,1,4,11.45,10.0,44,36,7,0,1,1,6.02,0,SYNTHETIC_DEMONSTRATION,True,High Risk,1,Unauthorized Confidential Access
+EMP_0146,2025-02-10,Sales,Account Executive,3,0,0,0,8.14,7.5,36,1,25,0,4,1,315.96,0,SYNTHETIC_DEMONSTRATION,True,Suspicious,1,Excessive Downloads
+EMP_0015,2025-02-16,Operations,Operations Analyst,2,0,0,1,12.68,5.73,21,0,1,0,0,1,37.6,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0094,2025-02-25,Finance,Financial Analyst,1,0,0,0,13.44,6.19,62,1,48,0,0,2,115.12,0,SYNTHETIC_DEMONSTRATION,True,Suspicious,1,Excessive Downloads
+EMP_0118,2025-02-27,Operations,Operations Analyst,2,0,0,4,10.53,4.39,20,14,3,0,1,2,12.83,0,SYNTHETIC_DEMONSTRATION,True,Suspicious,1,Unauthorized Confidential Access
+EMP_0016,2025-02-13,Operations,Operations Analyst,2,1,0,1,11.94,7.01,18,0,5,0,0,0,27.62,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0073,2025-02-28,Operations,Operations Analyst,2,0,0,4,11.03,6.59,29,11,5,0,0,0,15.92,0,SYNTHETIC_DEMONSTRATION,True,Suspicious,1,Unauthorized Confidential Access
+EMP_0038,2025-02-08,Finance,Financial Analyst,4,0,0,0,11.5,7.42,25,2,9,0,0,0,16.63,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0116,2025-02-13,Finance,Payroll Specialist,3,0,0,1,8.18,5.53,38,1,4,0,0,0,5.57,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0006,2025-02-10,Finance,Payroll Specialist,2,0,0,0,10.77,5.04,16,1,2,0,2,2,40.72,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0100,2025-02-17,Finance,Accountant,4,0,0,0,8.94,1.7,45,2,3,0,1,2,62.5,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0019,2025-02-04,Finance,Accountant,3,0,0,0,9.48,5.38,36,1,8,0,0,1,21.69,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0091,2025-02-07,Finance,Payroll Specialist,4,0,1,0,9.39,5.81,43,3,7,0,3,2,12.01,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0043,2025-02-15,Finance,Accountant,2,2,0,0,9.4,5.72,44,1,3,0,1,0,13.48,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0134,2025-02-12,Sales,Account Executive,3,0,0,0,13.43,4.37,28,1,2,0,0,1,10.74,1,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0125,2025-02-23,Sales,Account Executive,2,0,0,0,7.41,7.03,30,0,4,0,1,0,34.5,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0041,2025-02-20,Sales,Sales Analyst,2,0,0,0,11.25,6.79,35,0,6,0,1,1,69.22,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0087,2025-02-19,Sales,Sales Analyst,1,4,1,0,21.49,3.68,42,1,9,0,1,0,8.3,0,SYNTHETIC_DEMONSTRATION,True,Suspicious,1,Unusual Login Timing
+EMP_0038,2025-02-23,Finance,Payroll Specialist,3,0,0,0,10.97,3.38,33,3,3,0,3,1,20.9,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0111,2025-02-24,Finance,Financial Analyst,1,0,0,1,8.19,10.0,40,1,9,0,1,1,83.04,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0038,2025-02-06,Engineering,DevOps Engineer,2,0,0,2,12.66,9.6,8,0,1,0,0,0,29.45,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0061,2025-02-13,Finance,Payroll Specialist,3,1,0,3,10.49,3.6,45,24,5,0,0,0,5.13,0,SYNTHETIC_DEMONSTRATION,True,Suspicious,1,Unauthorized Confidential Access
+EMP_0107,2025-02-04,HR,Recruiter,1,0,0,1,9.45,3.71,5,0,5,1,4,1,129.31,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0072,2025-02-27,HR,Recruiter,2,0,0,0,9.37,5.6,30,0,1,0,0,1,16.71,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0121,2025-02-13,Operations,Operations Analyst,3,0,0,0,9.32,4.89,36,3,5,1,0,1,78.88,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0035,2025-02-01,HR,Recruiter,2,0,0,0,8.76,5.86,25,1,4,0,1,2,15.94,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0089,2025-02-10,Engineering,QA Analyst,3,0,0,1,9.31,4.0,73,1,56,0,1,1,330.58,0,SYNTHETIC_DEMONSTRATION,True,Suspicious,1,Excessive Downloads
+EMP_0150,2025-02-12,IT_Admin,System Administrator,2,0,1,0,9.85,3.58,33,0,7,1,1,0,20.77,1,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0128,2025-02-06,Operations,Operations Analyst,4,0,0,1,7.77,7.2,12,0,4,0,1,1,25.01,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0092,2025-02-02,Sales,Sales Analyst,1,0,0,0,9.05,8.89,14,1,9,0,1,1,3.24,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0140,2025-02-10,HR,HR Coordinator,4,2,0,1,0.79,4.95,34,0,6,0,2,1,6.93,0,SYNTHETIC_DEMONSTRATION,True,Suspicious,1,Unusual Login Timing
+EMP_0097,2025-02-16,Sales,Sales Analyst,1,0,0,0,7.21,5.99,27,3,7,0,1,1,22.61,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0006,2025-02-04,HR,HR Coordinator,2,0,0,2,11.89,4.56,34,1,7,1,1,2,18.69,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0064,2025-02-06,Operations,Operations Lead,2,3,0,0,3.85,9.42,28,0,1,1,1,1,17.25,0,SYNTHETIC_DEMONSTRATION,True,Suspicious,1,Unusual Login Timing
+EMP_0079,2025-02-04,Finance,Financial Analyst,4,1,0,0,8.26,4.94,37,2,2,1,0,0,21.3,1,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0045,2025-02-21,HR,Recruiter,4,0,0,0,9.37,4.49,10,1,8,0,1,2,41.87,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0150,2025-02-03,Sales,Account Executive,3,1,0,1,9.62,8.18,31,0,5,0,3,0,21.79,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0026,2025-02-17,IT_Admin,Security Analyst,2,1,0,0,9.36,7.2,42,2,5,0,2,2,16.4,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0003,2025-02-04,Sales,Account Executive,3,0,0,0,9.41,8.97,68,0,34,0,2,1,140.18,0,SYNTHETIC_DEMONSTRATION,True,Suspicious,1,Excessive Downloads
+EMP_0071,2025-02-19,Finance,Financial Analyst,4,5,1,4,13.46,6.23,50,35,8,0,1,0,8.76,0,SYNTHETIC_DEMONSTRATION,True,High Risk,1,Unauthorized Confidential Access
+EMP_0051,2025-02-24,Engineering,DevOps Engineer,4,0,0,0,8.13,3.99,7,1,3,0,0,0,33.0,1,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0004,2025-02-09,Finance,Financial Analyst,2,0,0,1,9.07,5.47,43,0,1,1,0,0,33.73,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0119,2025-02-27,Operations,Operations Lead,2,2,1,0,21.45,5.74,41,3,6,0,0,2,27.26,0,SYNTHETIC_DEMONSTRATION,True,Suspicious,1,Unusual Login Timing
+EMP_0028,2025-02-21,IT_Admin,System Administrator,1,0,0,0,9.65,2.8,5,0,80,2,3,0,710.9,0,SYNTHETIC_DEMONSTRATION,True,High Risk,1,Excessive Downloads
+EMP_0009,2025-02-10,Engineering,QA Analyst,2,0,0,0,12.55,4.65,35,3,6,0,2,0,15.47,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0105,2025-02-27,Operations,Operations Analyst,1,0,0,0,8.6,6.42,15,0,2,0,1,1,53.49,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0013,2025-02-12,IT_Admin,System Administrator,4,0,0,0,6.0,5.49,36,3,10,0,1,1,12.89,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0115,2025-02-02,Operations,Operations Lead,2,0,0,1,7.77,6.74,15,0,5,0,1,1,66.14,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0111,2025-02-08,Finance,Accountant,4,0,0,1,11.11,10.0,57,1,39,0,0,0,210.09,0,SYNTHETIC_DEMONSTRATION,True,Suspicious,1,Excessive Downloads
+EMP_0097,2025-02-19,Finance,Financial Analyst,2,0,0,1,13.26,5.34,40,1,7,0,0,1,28.86,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0014,2025-02-26,HR,HR Coordinator,3,0,0,1,11.53,2.98,37,3,6,0,1,0,8.45,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0111,2025-02-23,Engineering,QA Analyst,3,0,0,0,11.69,5.9,11,0,5,0,0,2,36.54,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0104,2025-02-10,Finance,Payroll Specialist,3,0,0,3,9.82,5.65,20,14,5,0,0,1,6.92,0,SYNTHETIC_DEMONSTRATION,True,Suspicious,1,Unauthorized Confidential Access
+EMP_0011,2025-02-23,Operations,Operations Lead,2,0,0,0,10.16,6.08,34,1,3,0,1,1,47.46,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0075,2025-02-13,Sales,Account Executive,1,0,0,0,8.99,6.25,41,2,2,0,1,0,18.25,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0107,2025-02-06,Operations,Operations Analyst,1,0,0,1,9.26,4.15,35,0,5,1,0,0,14.47,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0093,2025-02-08,Finance,Payroll Specialist,4,0,0,1,8.75,4.12,20,1,9,1,1,1,67.05,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0094,2025-02-21,HR,Recruiter,2,0,0,0,6.11,6.99,15,0,3,0,0,1,3.95,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0126,2025-02-12,Engineering,Software Engineer,2,1,0,0,10.47,4.48,29,1,4,0,2,1,8.27,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0136,2025-02-19,Finance,Accountant,3,0,1,1,7.97,10.0,22,0,12,1,0,0,6.68,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0074,2025-02-21,Engineering,QA Analyst,3,0,1,5,8.33,4.44,23,15,5,0,2,1,17.25,1,SYNTHETIC_DEMONSTRATION,True,Suspicious,1,Unauthorized Confidential Access
+EMP_0143,2025-02-26,IT_Admin,Support Engineer,3,0,0,0,10.75,5.79,23,2,4,5,10,9,1001.07,3,SYNTHETIC_DEMONSTRATION,True,High Risk,1,Data Exfiltration
+EMP_0147,2025-02-18,Sales,Sales Analyst,1,0,0,0,10.1,5.9,29,0,60,3,1,1,445.52,1,SYNTHETIC_DEMONSTRATION,True,High Risk,1,Excessive Downloads
+EMP_0026,2025-02-07,Engineering,DevOps Engineer,1,0,0,0,9.24,5.5,13,0,2,0,1,1,13.24,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0126,2025-02-27,Engineering,QA Analyst,1,0,0,0,9.68,5.91,44,2,5,1,0,0,5.59,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0067,2025-02-20,Operations,Operations Analyst,3,1,0,0,8.74,8.16,44,2,6,0,0,0,20.77,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0087,2025-02-23,IT_Admin,Support Engineer,3,0,0,1,9.92,6.8,33,2,6,0,0,0,21.34,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0012,2025-02-06,Sales,Sales Analyst,4,0,0,0,11.73,7.08,12,1,7,0,1,0,6.5,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0031,2025-02-21,Sales,Sales Analyst,4,1,0,0,12.67,8.39,43,0,5,0,2,2,69.95,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0021,2025-02-25,Engineering,Software Engineer,3,1,0,1,12.03,6.59,21,1,4,1,1,1,36.79,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0140,2025-02-19,Finance,Financial Analyst,4,5,0,6,10.95,7.79,56,35,5,0,0,1,55.79,0,SYNTHETIC_DEMONSTRATION,True,High Risk,1,Unauthorized Confidential Access
+EMP_0038,2025-02-28,Operations,Operations Analyst,4,4,0,6,10.59,10.0,44,38,6,0,0,1,32.83,0,SYNTHETIC_DEMONSTRATION,True,High Risk,1,Unauthorized Confidential Access
+EMP_0001,2025-02-28,Sales,Sales Analyst,4,0,0,0,9.77,5.24,43,1,5,0,1,2,13.3,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0072,2025-02-05,HR,Recruiter,3,1,0,0,10.71,7.86,43,4,6,5,5,4,986.82,4,SYNTHETIC_DEMONSTRATION,True,High Risk,1,Data Exfiltration
+EMP_0135,2025-02-28,HR,Recruiter,4,1,0,0,9.71,7.0,19,0,7,1,0,1,7.97,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0085,2025-02-04,Engineering,Software Engineer,3,0,0,0,8.76,5.61,58,1,40,0,0,0,267.27,0,SYNTHETIC_DEMONSTRATION,True,Suspicious,1,Excessive Downloads
+EMP_0129,2025-02-06,IT_Admin,Security Analyst,2,0,0,5,10.53,3.87,41,19,8,0,1,0,8.99,0,SYNTHETIC_DEMONSTRATION,True,Suspicious,1,Unauthorized Confidential Access
+EMP_0036,2025-02-21,IT_Admin,System Administrator,1,0,0,1,12.01,5.44,27,3,1,0,2,1,14.28,1,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0017,2025-02-17,Sales,Sales Analyst,2,0,0,0,9.38,6.6,17,1,4,0,3,2,5.79,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0004,2025-02-10,Operations,Operations Lead,2,0,0,0,9.52,7.4,37,1,5,0,2,2,39.35,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0084,2025-02-10,HR,Recruiter,4,1,0,0,10.56,7.29,7,0,2,0,1,1,30.43,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0083,2025-02-18,HR,HR Coordinator,3,1,0,0,8.59,5.11,45,0,7,0,0,1,10.8,1,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0069,2025-02-11,HR,Recruiter,1,0,0,0,10.01,3.4,44,1,70,2,1,1,549.3,0,SYNTHETIC_DEMONSTRATION,True,High Risk,1,Excessive Downloads
+EMP_0080,2025-02-24,Sales,Sales Analyst,4,1,0,1,10.79,4.44,33,1,1,0,0,1,13.79,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0097,2025-02-12,Operations,Operations Lead,1,0,0,0,10.57,9.02,22,0,5,0,0,0,8.04,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0078,2025-02-26,Engineering,Software Engineer,3,3,1,0,4.32,3.21,15,0,7,0,0,0,25.29,0,SYNTHETIC_DEMONSTRATION,True,Suspicious,1,Unusual Login Timing
+EMP_0149,2025-02-05,Operations,Operations Lead,1,0,0,0,9.85,6.76,26,0,4,0,1,2,6.94,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0012,2025-02-06,HR,Recruiter,2,0,0,0,11.69,5.18,39,2,5,1,0,2,25.49,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0105,2025-02-10,Finance,Accountant,3,2,1,0,1.38,6.37,11,1,2,0,1,0,103.88,0,SYNTHETIC_DEMONSTRATION,True,Suspicious,1,Unusual Login Timing
+EMP_0070,2025-02-23,IT_Admin,Security Analyst,3,0,1,0,7.95,6.29,10,1,1,0,0,0,15.54,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0117,2025-02-24,HR,HR Coordinator,2,0,0,4,10.19,5.41,35,14,6,0,1,1,101.79,0,SYNTHETIC_DEMONSTRATION,True,Suspicious,1,Unauthorized Confidential Access
+EMP_0094,2025-02-03,Finance,Payroll Specialist,3,0,0,1,13.85,6.57,34,0,3,0,1,0,45.04,1,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0050,2025-02-16,Engineering,Software Engineer,3,0,0,0,8.07,7.02,32,2,114,1,0,1,813.04,0,SYNTHETIC_DEMONSTRATION,True,High Risk,1,Excessive Downloads
+EMP_0043,2025-02-07,Sales,Sales Analyst,3,0,0,0,9.79,5.95,43,0,3,0,4,2,115.62,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0109,2025-02-27,Sales,Sales Analyst,4,0,0,0,10.31,6.23,6,1,3,0,1,0,23.22,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0122,2025-02-23,HR,Recruiter,3,0,0,0,10.7,4.87,33,1,4,0,1,2,7.47,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0098,2025-02-04,IT_Admin,Support Engineer,4,0,0,0,10.79,6.54,25,1,3,0,2,0,67.11,1,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0106,2025-02-05,Finance,Financial Analyst,2,0,0,0,10.51,7.45,8,0,3,0,0,0,15.83,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0109,2025-02-27,Sales,Sales Analyst,2,4,0,5,7.42,4.02,46,32,4,1,0,1,11.11,0,SYNTHETIC_DEMONSTRATION,True,High Risk,1,Unauthorized Confidential Access
+EMP_0066,2025-02-05,Sales,Account Executive,4,0,0,1,12.82,5.01,30,0,3,0,2,0,66.14,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0145,2025-02-24,HR,HR Coordinator,2,1,0,0,13.02,6.86,18,0,6,0,0,1,62.46,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0124,2025-02-27,Engineering,Software Engineer,4,0,0,0,10.2,5.4,8,0,6,0,1,0,2.3,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0078,2025-02-09,Finance,Payroll Specialist,1,0,0,0,12.23,6.83,44,0,4,0,2,3,26.6,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0062,2025-02-19,HR,Recruiter,2,2,0,0,0.33,5.89,24,0,8,0,0,0,7.92,0,SYNTHETIC_DEMONSTRATION,True,Suspicious,1,Unusual Login Timing
+EMP_0005,2025-02-06,IT_Admin,Security Analyst,1,0,0,1,9.89,1.83,12,1,8,0,0,0,14.8,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0123,2025-02-13,Sales,Sales Analyst,1,3,1,0,1.11,8.83,39,0,1,0,1,0,13.47,0,SYNTHETIC_DEMONSTRATION,True,Suspicious,1,Unusual Login Timing
+EMP_0123,2025-02-24,Finance,Accountant,2,0,0,0,7.72,7.48,44,2,6,0,0,1,44.68,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0008,2025-02-28,Operations,Operations Analyst,4,0,0,1,11.34,7.17,40,2,4,8,10,5,940.67,4,SYNTHETIC_DEMONSTRATION,True,High Risk,1,Data Exfiltration
+EMP_0146,2025-02-13,Sales,Account Executive,1,0,1,0,6.0,6.07,12,0,4,0,2,0,30.18,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0150,2025-02-18,Finance,Payroll Specialist,1,0,0,0,10.93,6.05,44,1,3,0,0,4,21.06,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0045,2025-02-20,IT_Admin,System Administrator,2,0,0,0,10.93,8.51,16,0,4,0,1,0,5.58,1,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0050,2025-02-07,Finance,Accountant,1,0,0,1,8.93,1.64,41,1,6,0,2,0,28.53,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0059,2025-02-05,Sales,Account Executive,4,5,0,5,10.27,10.0,53,34,8,0,1,0,313.8,0,SYNTHETIC_DEMONSTRATION,True,High Risk,1,Unauthorized Confidential Access
+EMP_0091,2025-02-25,HR,Recruiter,3,1,0,0,9.96,7.35,39,2,3,0,3,0,2.41,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0118,2025-02-14,Finance,Accountant,1,0,0,0,8.72,5.71,8,0,3,0,0,0,7.65,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0008,2025-02-28,Operations,Operations Analyst,3,0,0,0,10.1,8.82,19,0,96,3,1,1,674.32,0,SYNTHETIC_DEMONSTRATION,True,High Risk,1,Excessive Downloads
+EMP_0009,2025-02-16,IT_Admin,System Administrator,3,1,0,0,8.14,6.94,12,0,7,0,1,2,4.79,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0106,2025-02-28,Operations,Operations Analyst,1,0,0,0,10.39,5.88,21,1,7,1,0,0,9.96,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0127,2025-02-26,IT_Admin,Security Analyst,4,0,0,1,10.67,6.09,21,1,9,0,1,0,20.25,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0080,2025-02-07,Operations,Operations Analyst,2,0,0,1,10.71,4.47,31,3,1,0,0,1,19.36,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0042,2025-02-17,Sales,Account Executive,4,0,0,0,10.5,5.29,42,2,7,0,1,0,29.24,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0132,2025-02-26,Sales,Account Executive,3,0,0,0,6.44,7.6,20,0,4,0,1,1,19.09,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0150,2025-02-13,IT_Admin,System Administrator,4,1,0,0,14.9,3.43,43,2,10,0,0,0,30.63,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0109,2025-02-27,Sales,Sales Analyst,3,0,0,0,8.83,6.56,23,0,7,0,0,2,17.76,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0075,2025-02-13,Operations,Operations Lead,3,1,0,0,10.57,5.24,17,2,4,2,1,0,12.94,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0004,2025-02-19,Operations,Operations Analyst,1,2,0,7,9.38,6.75,37,20,4,0,1,0,28.0,0,SYNTHETIC_DEMONSTRATION,True,High Risk,1,Unauthorized Confidential Access
+EMP_0035,2025-02-06,IT_Admin,Security Analyst,3,0,0,3,16.12,5.01,24,16,5,0,1,1,11.69,0,SYNTHETIC_DEMONSTRATION,True,Suspicious,1,Unauthorized Confidential Access
+EMP_0112,2025-02-05,Sales,Account Executive,3,2,0,0,23.66,4.95,27,3,8,0,0,0,10.2,0,SYNTHETIC_DEMONSTRATION,True,Suspicious,1,Unusual Login Timing
+EMP_0097,2025-02-25,Sales,Sales Analyst,1,1,0,1,14.28,4.4,18,0,7,1,0,1,7.11,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0060,2025-02-13,Sales,Account Executive,1,0,0,0,8.63,4.59,27,0,9,2,0,0,54.61,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0129,2025-02-02,IT_Admin,System Administrator,2,0,0,0,10.72,6.43,24,2,2,0,1,1,49.77,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0114,2025-02-02,Finance,Financial Analyst,1,0,0,0,8.98,6.12,22,2,6,0,0,0,34.98,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0141,2025-02-09,Sales,Sales Analyst,4,0,0,1,10.18,7.88,35,1,3,0,0,0,2.09,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0020,2025-02-15,Operations,Operations Lead,2,0,0,1,9.74,7.91,30,3,2,0,0,1,17.46,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0033,2025-02-17,Engineering,DevOps Engineer,1,0,0,3,10.2,5.06,22,8,6,0,2,1,2.47,0,SYNTHETIC_DEMONSTRATION,True,Suspicious,1,Unauthorized Confidential Access
+EMP_0049,2025-02-22,IT_Admin,Security Analyst,1,0,0,0,9.71,7.86,37,0,32,0,1,1,210.19,0,SYNTHETIC_DEMONSTRATION,True,Suspicious,1,Excessive Downloads
+EMP_0004,2025-02-24,Sales,Account Executive,3,0,0,0,11.15,6.15,30,1,6,1,1,1,48.93,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0142,2025-02-19,IT_Admin,System Administrator,2,1,0,0,14.09,7.32,24,1,5,0,1,0,52.56,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0039,2025-02-07,HR,Recruiter,1,0,0,0,9.17,4.2,25,1,0,0,0,1,30.09,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0052,2025-02-06,Sales,Account Executive,1,0,0,0,13.44,7.53,38,0,6,0,2,2,33.87,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0024,2025-02-28,Operations,Operations Analyst,3,0,0,1,7.46,8.67,29,1,5,0,1,1,32.99,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0003,2025-02-18,Sales,Sales Analyst,1,0,1,0,13.01,7.27,37,3,6,0,1,0,39.31,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0029,2025-02-15,HR,Recruiter,3,1,0,0,9.13,3.03,45,0,4,1,0,0,192.61,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0074,2025-02-10,Engineering,QA Analyst,4,0,0,0,12.0,3.26,45,0,2,1,3,0,101.27,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0083,2025-02-09,Operations,Operations Lead,2,0,0,0,6.0,6.94,19,1,2,0,0,0,8.02,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0136,2025-02-04,IT_Admin,Support Engineer,1,0,0,0,10.52,6.62,6,0,5,0,1,2,19.91,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0133,2025-02-03,Operations,Operations Analyst,2,0,0,0,10.65,3.24,41,2,104,4,1,1,883.04,0,SYNTHETIC_DEMONSTRATION,True,High Risk,1,Excessive Downloads
+EMP_0016,2025-02-15,IT_Admin,Support Engineer,4,0,0,0,9.34,3.68,17,0,6,0,1,0,19.82,1,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0066,2025-02-09,Sales,Sales Analyst,3,0,0,0,8.67,6.59,49,2,35,0,4,0,193.32,1,SYNTHETIC_DEMONSTRATION,True,Suspicious,1,Excessive Downloads
+EMP_0073,2025-02-09,Sales,Account Executive,2,3,0,0,4.4,5.17,5,0,2,0,0,0,32.67,0,SYNTHETIC_DEMONSTRATION,True,Suspicious,1,Unusual Login Timing
+EMP_0012,2025-02-23,Operations,Operations Lead,1,2,1,0,1.76,8.42,33,0,2,0,0,1,24.78,0,SYNTHETIC_DEMONSTRATION,True,Suspicious,1,Unusual Login Timing
+EMP_0007,2025-02-20,IT_Admin,System Administrator,1,3,1,0,1.06,7.36,11,1,6,0,1,1,18.59,0,SYNTHETIC_DEMONSTRATION,True,Suspicious,1,Unusual Login Timing
+EMP_0001,2025-02-22,Operations,Operations Analyst,2,0,0,0,8.64,3.03,37,3,7,0,1,0,17.84,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0009,2025-02-20,Finance,Accountant,2,0,0,0,8.26,6.2,15,1,8,0,1,0,17.35,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0051,2025-02-13,HR,Recruiter,4,0,0,0,10.33,8.84,36,1,3,1,2,1,16.52,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0106,2025-02-27,IT_Admin,Support Engineer,4,2,1,0,8.77,7.13,68,0,33,0,1,0,209.55,0,SYNTHETIC_DEMONSTRATION,True,Suspicious,1,Excessive Downloads
+EMP_0066,2025-02-17,Operations,Operations Lead,2,1,0,0,12.21,6.24,41,3,4,0,1,1,34.86,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0070,2025-02-11,Finance,Accountant,1,0,1,0,7.96,1.68,33,2,7,0,0,0,4.93,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0057,2025-02-14,HR,Recruiter,1,0,1,0,9.49,10.0,39,3,4,1,2,0,8.48,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0039,2025-02-16,HR,Recruiter,1,4,1,0,3.88,5.54,24,0,4,0,1,0,37.93,0,SYNTHETIC_DEMONSTRATION,True,Suspicious,1,Unusual Login Timing
+EMP_0091,2025-02-03,Finance,Accountant,3,0,0,0,9.01,5.85,40,0,7,0,3,1,38.94,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0047,2025-02-28,Sales,Account Executive,3,0,0,0,10.07,6.09,17,2,2,0,0,0,13.47,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0043,2025-02-15,Operations,Operations Lead,2,0,0,0,10.04,6.18,30,1,7,1,1,1,10.57,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0101,2025-02-24,IT_Admin,Support Engineer,4,0,0,1,10.81,5.33,57,4,38,1,0,0,291.84,0,SYNTHETIC_DEMONSTRATION,True,Suspicious,1,Excessive Downloads
+EMP_0122,2025-02-26,HR,HR Coordinator,2,0,0,2,11.7,5.37,24,0,2,1,0,0,34.38,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0070,2025-02-05,Sales,Sales Analyst,1,0,0,0,11.8,4.85,33,1,4,0,1,0,13.49,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0011,2025-02-15,Sales,Account Executive,2,1,0,0,9.72,8.08,29,2,6,0,1,0,44.59,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0122,2025-02-21,IT_Admin,Support Engineer,1,2,0,7,12.72,3.76,49,26,5,0,1,0,8.99,0,SYNTHETIC_DEMONSTRATION,True,High Risk,1,Unauthorized Confidential Access
+EMP_0078,2025-02-04,HR,Recruiter,3,0,0,0,7.83,8.55,26,1,6,0,0,1,39.56,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0069,2025-02-04,Operations,Operations Lead,4,0,1,1,10.49,4.77,7,0,7,0,0,3,77.15,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0137,2025-02-02,Finance,Accountant,3,0,0,1,14.57,7.34,29,1,3,0,1,0,5.41,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0109,2025-02-13,Operations,Operations Lead,1,0,0,0,11.27,5.29,40,4,112,4,0,1,755.6,0,SYNTHETIC_DEMONSTRATION,True,High Risk,1,Excessive Downloads
+EMP_0091,2025-02-03,Finance,Accountant,2,1,0,0,13.79,7.27,33,0,2,0,0,2,46.34,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0018,2025-02-24,IT_Admin,Security Analyst,2,0,0,0,9.28,7.32,39,3,5,0,0,0,43.17,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0134,2025-02-05,Finance,Payroll Specialist,2,0,0,0,12.27,8.61,10,0,6,0,1,1,25.72,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0047,2025-02-07,IT_Admin,Support Engineer,1,0,0,1,8.62,4.46,34,4,85,1,0,2,395.68,0,SYNTHETIC_DEMONSTRATION,True,High Risk,1,Excessive Downloads
+EMP_0028,2025-02-21,HR,Recruiter,3,0,0,1,9.11,7.09,29,1,5,0,1,0,28.98,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0121,2025-02-07,Finance,Financial Analyst,2,2,1,0,4.7,2.38,29,0,4,0,2,1,9.02,0,SYNTHETIC_DEMONSTRATION,True,Suspicious,1,Unusual Login Timing
+EMP_0027,2025-02-06,Finance,Accountant,2,0,0,0,12.04,5.2,27,1,4,0,1,0,7.88,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0002,2025-02-07,Operations,Operations Lead,1,0,0,0,11.25,5.92,31,0,3,0,1,2,4.88,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0135,2025-02-05,Operations,Operations Analyst,2,0,0,3,11.4,8.17,37,24,8,0,1,0,34.58,0,SYNTHETIC_DEMONSTRATION,True,Suspicious,1,Unauthorized Confidential Access
+EMP_0047,2025-02-22,Operations,Operations Analyst,3,0,0,0,12.13,5.93,45,0,8,0,0,1,24.5,1,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0128,2025-02-19,IT_Admin,System Administrator,4,0,0,0,6.0,7.7,11,1,5,0,2,1,20.46,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0092,2025-02-23,Finance,Payroll Specialist,4,0,0,2,10.4,6.99,17,1,5,1,1,0,7.64,1,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0117,2025-02-26,IT_Admin,Security Analyst,1,1,0,0,11.7,9.51,20,2,7,0,2,0,32.11,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0063,2025-02-24,Engineering,DevOps Engineer,2,0,0,0,8.27,4.74,16,0,3,0,1,2,9.18,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0087,2025-02-13,Finance,Payroll Specialist,1,0,0,1,10.27,4.23,36,2,7,0,2,0,22.03,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0056,2025-02-20,IT_Admin,Support Engineer,4,0,0,0,11.48,7.44,36,3,114,1,1,1,569.23,0,SYNTHETIC_DEMONSTRATION,True,High Risk,1,Excessive Downloads
+EMP_0039,2025-02-09,HR,Recruiter,1,0,0,0,8.13,8.23,8,1,3,0,0,0,22.74,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0105,2025-02-19,IT_Admin,Security Analyst,2,0,0,0,8.08,8.1,40,1,6,5,5,9,441.5,6,SYNTHETIC_DEMONSTRATION,True,High Risk,1,Data Exfiltration
+EMP_0145,2025-02-19,Operations,Operations Lead,3,0,0,0,7.24,6.75,40,2,5,0,1,0,8.07,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0014,2025-02-01,Operations,Operations Analyst,2,0,0,0,6.0,7.4,32,0,7,1,0,0,35.57,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0046,2025-02-08,Sales,Account Executive,3,0,1,0,9.99,6.45,10,0,2,1,0,0,40.87,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0054,2025-02-17,Sales,Sales Analyst,4,0,0,0,9.45,6.87,57,1,32,0,1,0,202.03,0,SYNTHETIC_DEMONSTRATION,True,Suspicious,1,Excessive Downloads
+EMP_0015,2025-02-21,Finance,Payroll Specialist,3,0,0,0,9.18,7.09,15,1,3,0,1,1,39.51,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0056,2025-02-09,HR,HR Coordinator,1,0,0,0,10.4,6.32,26,1,2,0,0,1,95.02,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0131,2025-02-10,Engineering,DevOps Engineer,1,4,1,0,2.37,2.46,31,2,5,0,0,1,33.58,0,SYNTHETIC_DEMONSTRATION,True,Suspicious,1,Unusual Login Timing
+EMP_0118,2025-02-04,Finance,Accountant,3,1,0,0,11.54,6.59,27,1,2,0,0,1,12.65,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0067,2025-02-28,Operations,Operations Lead,4,0,0,0,8.46,9.67,17,0,6,0,1,2,18.25,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0099,2025-02-05,Operations,Operations Analyst,1,0,0,5,12.42,6.69,36,16,3,0,0,1,28.33,0,SYNTHETIC_DEMONSTRATION,True,Suspicious,1,Unauthorized Confidential Access
+EMP_0007,2025-02-10,HR,HR Coordinator,2,0,0,0,10.89,5.49,6,0,1,0,1,0,47.91,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0131,2025-02-24,HR,HR Coordinator,4,1,1,0,12.64,5.38,26,1,1,0,0,1,50.72,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0081,2025-02-22,Engineering,DevOps Engineer,1,0,0,0,11.45,5.98,49,1,41,0,1,1,183.41,0,SYNTHETIC_DEMONSTRATION,True,Suspicious,1,Excessive Downloads
+EMP_0009,2025-02-23,HR,HR Coordinator,1,0,0,0,6.88,3.43,41,3,26,0,1,1,118.91,0,SYNTHETIC_DEMONSTRATION,True,Suspicious,1,Excessive Downloads
+EMP_0078,2025-02-19,HR,Recruiter,1,0,0,1,14.62,7.88,35,1,2,3,8,8,1078.17,3,SYNTHETIC_DEMONSTRATION,True,High Risk,1,Data Exfiltration
+EMP_0008,2025-02-10,Operations,Operations Lead,2,0,0,0,9.77,5.63,35,0,2,0,2,0,12.39,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0044,2025-02-20,Finance,Payroll Specialist,1,0,1,0,9.39,6.37,30,2,7,0,0,0,33.44,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0144,2025-02-13,Sales,Sales Analyst,4,0,0,0,8.75,5.62,8,1,3,0,0,1,21.85,1,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0129,2025-02-19,IT_Admin,Support Engineer,3,0,0,1,7.45,6.31,41,1,4,0,1,0,49.6,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0091,2025-02-18,Finance,Payroll Specialist,4,1,0,0,10.73,6.61,26,1,1,0,0,0,37.67,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0053,2025-02-27,Sales,Sales Analyst,4,0,0,0,11.79,6.8,31,0,4,0,0,0,5.46,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0110,2025-02-25,Operations,Operations Lead,4,0,0,0,8.61,3.72,34,1,7,0,1,0,23.13,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0120,2025-02-03,IT_Admin,Support Engineer,4,1,0,0,7.71,6.59,14,1,6,7,5,6,714.5,5,SYNTHETIC_DEMONSTRATION,True,High Risk,1,Data Exfiltration
+EMP_0117,2025-02-04,IT_Admin,System Administrator,2,0,0,1,11.27,5.82,26,0,6,0,1,1,21.71,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0077,2025-02-19,Finance,Accountant,1,0,0,1,12.37,5.55,36,1,5,0,1,1,10.55,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0145,2025-02-04,Operations,Operations Lead,4,0,0,0,11.13,5.32,36,2,87,5,0,1,820.7,0,SYNTHETIC_DEMONSTRATION,True,High Risk,1,Excessive Downloads
+EMP_0030,2025-02-10,Engineering,DevOps Engineer,4,0,0,0,8.51,8.95,12,0,8,0,0,0,18.14,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0047,2025-02-04,IT_Admin,Support Engineer,3,0,1,0,11.96,7.47,38,2,5,0,0,0,31.93,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0055,2025-02-11,HR,HR Coordinator,4,1,1,1,7.97,3.97,41,2,7,0,2,1,10.66,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0141,2025-02-16,Engineering,Software Engineer,2,0,0,0,10.95,6.51,11,0,2,0,0,1,18.57,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0105,2025-02-02,Finance,Payroll Specialist,1,0,0,0,10.82,8.56,5,0,1,0,1,1,14.45,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0106,2025-02-02,Sales,Sales Analyst,3,0,0,0,10.42,6.88,38,2,10,0,1,0,11.1,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0020,2025-02-10,HR,HR Coordinator,4,0,0,0,12.5,5.39,6,0,7,1,1,0,154.95,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0048,2025-02-12,Operations,Operations Lead,1,0,0,0,11.08,3.23,24,0,10,0,0,0,7.25,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0125,2025-02-11,Finance,Accountant,3,1,1,0,7.39,5.29,38,1,6,0,0,1,14.22,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0042,2025-02-13,IT_Admin,Support Engineer,2,1,1,0,8.11,5.66,45,2,13,0,2,0,6.45,0,SYNTHETIC_DEMONSTRATION,True,Normal,0,Normal
+EMP_0052,2025-02-03,Sales,Sales Analyst,3,1,0,0,10.29,6.56,69,2,52,0,1,0,210.79,0,SYNTHETIC_DEMONSTRATION,True,Suspicious,1,Excessive Downloads

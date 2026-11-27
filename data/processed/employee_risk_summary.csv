@@ -1,0 +1,121 @@
+employee_id,department,role,days_monitored,max_risk_score,avg_risk_score,avg_calibrated_prob,max_anomaly_score,suspicious_days,high_risk_days,total_downloads,total_data_mb,overall_risk_level
+EMP_0117,IT_Admin,Security Analyst,45,100.0,17.7,0.1567,1.0,0,7,537,4307.03,Critical Risk
+EMP_0007,Finance,Payroll Specialist,45,100.0,16.9,0.1361,1.0,0,6,689,3584.72,Critical Risk
+EMP_0001,Finance,Financial Analyst,45,100.0,12.8,0.1115,1.0,0,5,615,2973.78,Critical Risk
+EMP_0099,IT_Admin,System Administrator,45,100.0,11.5,0.0906,1.0,0,4,542,2150.31,Critical Risk
+EMP_0104,HR,Recruiter,45,100.0,10.8,0.0891,1.0,0,4,318,2479.62,Critical Risk
+EMP_0075,IT_Admin,System Administrator,45,100.0,10.7,0.0892,0.9998,0,4,309,1183.49,Critical Risk
+EMP_0019,Finance,Financial Analyst,45,100.0,10.5,0.0893,1.0,0,4,368,1639.1,Critical Risk
+EMP_0033,IT_Admin,Security Analyst,45,100.0,10.4,0.0916,1.0,0,4,284,1790.21,Critical Risk
+EMP_0005,Sales,Sales Analyst,45,100.0,9.7,0.0891,1.0,0,4,242,869.39,Critical Risk
+EMP_0103,Finance,Payroll Specialist,38,84.9,15.7,0.1579,0.9998,0,6,386,1289.73,Critical Risk
+EMP_0008,HR,HR Coordinator,39,84.9,12.8,0.1283,0.9987,0,5,179,193.74,Critical Risk
+EMP_0095,Sales,Account Executive,34,84.9,11.1,0.1138,0.9974,0,4,219,1080.89,Critical Risk
+EMP_0093,IT_Admin,Security Analyst,36,84.9,9.8,0.0836,0.9966,0,3,278,559.8,Critical Risk
+EMP_0053,Sales,Account Executive,37,84.9,9.6,0.0813,0.9992,0,3,344,804.6,Critical Risk
+EMP_0027,IT_Admin,System Administrator,35,84.9,9.2,0.0858,0.9974,0,3,129,398.44,Critical Risk
+EMP_0110,HR,HR Coordinator,35,84.8,9.7,0.0864,0.9943,0,3,150,375.84,Critical Risk
+EMP_0009,IT_Admin,Security Analyst,35,84.8,8.6,0.0597,0.993,0,2,232,660.57,Critical Risk
+EMP_0055,Finance,Accountant,35,84.8,7.1,0.0582,0.993,0,2,181,389.66,Critical Risk
+EMP_0070,Operations,Operations Lead,36,84.7,9.9,0.0836,0.9907,0,3,287,918.34,Critical Risk
+EMP_0120,Engineering,QA Analyst,35,84.7,9.7,0.0872,0.9909,0,3,97,494.43,Critical Risk
+EMP_0079,Finance,Accountant,35,84.6,11.0,0.1142,0.9846,0,4,145,276.21,Critical Risk
+EMP_0085,Finance,Payroll Specialist,37,84.4,15.2,0.1367,1.0,0,5,316,686.83,Critical Risk
+EMP_0016,Operations,Operations Lead,34,84.4,12.6,0.1473,1.0,0,5,199,603.17,Critical Risk
+EMP_0094,Operations,Operations Lead,34,84.3,11.5,0.1176,1.0,0,4,177,503.58,Critical Risk
+EMP_0100,Operations,Support Engineer,35,84.3,6.4,0.0573,0.9734,0,2,250,430.22,Critical Risk
+EMP_0092,HR,HR Coordinator,34,20.6,4.7,0.003,0.8095,0,0,263,392.44,Low Risk
+EMP_0038,HR,HR Coordinator,35,20.0,3.1,0.0006,0.7995,0,0,238,603.85,Low Risk
+EMP_0012,Engineering,Software Engineer,35,19.5,2.0,0.0003,0.7773,0,0,163,654.83,Low Risk
+EMP_0020,HR,Recruiter,34,19.2,3.3,0.0003,0.7691,0,0,87,348.46,Low Risk
+EMP_0072,Engineering,QA Analyst,34,19.2,2.5,0.0002,0.7664,0,0,211,859.6,Low Risk
+EMP_0029,Sales,Account Executive,36,17.7,4.8,0.0037,0.6454,0,0,288,702.3,Low Risk
+EMP_0069,IT_Admin,Security Analyst,34,17.5,2.5,0.0004,0.6993,0,0,239,592.74,Low Risk
+EMP_0028,Operations,Support Engineer,34,17.4,2.2,0.0003,0.6937,0,0,153,160.36,Low Risk
+EMP_0074,HR,HR Coordinator,33,17.2,2.0,0.0006,0.6802,0,0,94,189.49,Low Risk
+EMP_0021,IT_Admin,Security Analyst,34,16.8,2.3,0.0004,0.6683,0,0,237,311.88,Low Risk
+EMP_0076,Operations,Support Engineer,35,16.7,2.9,0.0003,0.6621,0,0,227,282.81,Low Risk
+EMP_0115,Finance,Financial Analyst,34,16.4,3.8,0.0005,0.6544,0,0,266,722.44,Low Risk
+EMP_0004,Operations,Support Engineer,34,16.4,3.7,0.0009,0.6564,0,0,210,630.44,Low Risk
+EMP_0111,IT_Admin,Security Analyst,35,16.3,2.7,0.001,0.653,0,0,245,213.64,Low Risk
+EMP_0031,Finance,Financial Analyst,34,16.2,3.2,0.0003,0.6461,0,0,129,213.92,Low Risk
+EMP_0088,Operations,Operations Lead,34,16.1,2.7,0.0003,0.6444,0,0,143,518.88,Low Risk
+EMP_0065,Sales,Sales Analyst,34,16.0,2.3,0.0062,0.5065,0,0,71,498.65,Low Risk
+EMP_0077,Sales,Account Executive,35,15.9,3.1,0.0016,0.6364,0,0,101,187.76,Low Risk
+EMP_0119,Sales,Sales Analyst,36,15.6,3.8,0.0003,0.6248,0,0,110,221.86,Low Risk
+EMP_0078,Engineering,Software Engineer,37,15.6,3.2,0.0002,0.6242,0,0,125,198.45,Low Risk
+EMP_0003,IT_Admin,Security Analyst,35,15.6,3.0,0.0003,0.6232,0,0,174,316.73,Low Risk
+EMP_0037,Finance,Financial Analyst,35,15.5,3.1,0.0002,0.6208,0,0,95,448.71,Low Risk
+EMP_0002,HR,Recruiter,34,15.5,2.8,0.0005,0.6178,0,0,259,579.54,Low Risk
+EMP_0081,IT_Admin,Security Analyst,36,15.4,2.9,0.0003,0.6164,0,0,153,288.33,Low Risk
+EMP_0116,HR,HR Coordinator,34,15.4,2.9,0.0011,0.614,0,0,303,825.26,Low Risk
+EMP_0059,Sales,Account Executive,36,15.3,4.0,0.0003,0.6097,0,0,144,194.18,Low Risk
+EMP_0090,Engineering,Software Engineer,34,15.3,2.6,0.0003,0.6107,0,0,144,376.55,Low Risk
+EMP_0049,Finance,Payroll Specialist,37,15.3,2.0,0.0024,0.6107,0,0,151,434.77,Low Risk
+EMP_0112,Operations,Support Engineer,33,15.2,2.2,0.0013,0.6076,0,0,195,235.16,Low Risk
+EMP_0036,Engineering,DevOps Engineer,35,15.1,2.7,0.0002,0.604,0,0,87,423.05,Low Risk
+EMP_0086,HR,Recruiter,33,15.1,2.7,0.0007,0.6038,0,0,185,602.79,Low Risk
+EMP_0025,Finance,Accountant,35,15.1,2.6,0.0003,0.6015,0,0,215,465.37,Low Risk
+EMP_0064,Operations,Operations Lead,37,15.1,1.8,0.0004,0.605,0,0,204,817.81,Low Risk
+EMP_0054,Engineering,DevOps Engineer,35,14.9,2.6,0.0003,0.5933,0,0,93,546.67,Low Risk
+EMP_0091,Finance,Payroll Specialist,34,14.9,2.0,0.0003,0.5938,0,0,218,303.08,Low Risk
+EMP_0102,Engineering,DevOps Engineer,34,14.8,1.9,0.0004,0.5906,0,0,180,534.08,Low Risk
+EMP_0056,HR,HR Coordinator,36,14.7,3.2,0.0006,0.5867,0,0,90,228.85,Low Risk
+EMP_0013,Finance,Accountant,36,14.7,2.4,0.0003,0.587,0,0,245,556.96,Low Risk
+EMP_0061,Finance,Payroll Specialist,34,14.7,2.3,0.0005,0.5884,0,0,104,702.77,Low Risk
+EMP_0067,Finance,Payroll Specialist,35,14.6,3.1,0.001,0.579,0,0,193,722.34,Low Risk
+EMP_0022,Operations,Operations Lead,35,14.6,2.7,0.0002,0.5833,0,0,112,368.19,Low Risk
+EMP_0015,IT_Admin,Security Analyst,37,14.6,2.7,0.0017,0.5827,0,0,81,820.28,Low Risk
+EMP_0047,Sales,Sales Analyst,37,14.5,3.3,0.0003,0.5748,0,0,74,550.45,Low Risk
+EMP_0098,HR,HR Coordinator,35,14.5,2.5,0.0003,0.5775,0,0,246,624.91,Low Risk
+EMP_0046,Operations,Operations Lead,34,14.5,2.4,0.0005,0.5786,0,0,226,223.96,Low Risk
+EMP_0106,Operations,Support Engineer,34,14.4,3.0,0.0004,0.5761,0,0,246,523.5,Low Risk
+EMP_0068,HR,HR Coordinator,37,14.4,2.9,0.0035,0.5743,0,0,186,643.66,Low Risk
+EMP_0114,Engineering,DevOps Engineer,35,14.4,2.4,0.0007,0.5742,0,0,141,436.05,Low Risk
+EMP_0035,Sales,Account Executive,34,14.4,2.2,0.0031,0.5767,0,0,183,194.65,Low Risk
+EMP_0030,Engineering,Software Engineer,35,14.4,1.8,0.0004,0.5731,0,0,290,694.17,Low Risk
+EMP_0048,Engineering,QA Analyst,36,14.3,2.5,0.0004,0.5704,0,0,263,668.66,Low Risk
+EMP_0107,Sales,Sales Analyst,35,14.3,2.3,0.0003,0.5708,0,0,122,245.09,Low Risk
+EMP_0109,Finance,Payroll Specialist,34,14.2,3.4,0.0009,0.5657,0,0,160,641.17,Low Risk
+EMP_0105,IT_Admin,System Administrator,33,14.2,3.3,0.0003,0.5687,0,0,214,645.81,Low Risk
+EMP_0043,Finance,Accountant,35,14.2,2.4,0.0006,0.5662,0,0,77,518.95,Low Risk
+EMP_0026,HR,HR Coordinator,35,14.1,3.7,0.0019,0.5616,0,0,154,242.13,Low Risk
+EMP_0014,HR,Recruiter,34,14.1,2.6,0.0004,0.5615,0,0,132,734.09,Low Risk
+EMP_0052,Operations,Operations Lead,34,14.1,2.6,0.0008,0.564,0,0,241,616.78,Low Risk
+EMP_0018,Engineering,DevOps Engineer,36,14.0,2.5,0.0004,0.5589,0,0,180,461.37,Low Risk
+EMP_0063,IT_Admin,System Administrator,36,14.0,2.1,0.001,0.5591,0,0,145,347.48,Low Risk
+EMP_0024,Engineering,DevOps Engineer,35,13.9,2.2,0.0003,0.557,0,0,254,255.51,Low Risk
+EMP_0097,Finance,Accountant,33,13.7,1.7,0.0004,0.5457,0,0,79,785.53,Low Risk
+EMP_0096,Engineering,Software Engineer,33,13.6,1.8,0.0009,0.5334,0,0,91,413.4,Low Risk
+EMP_0089,Sales,Account Executive,36,13.6,1.8,0.0003,0.5429,0,0,177,458.1,Low Risk
+EMP_0010,Operations,Operations Lead,37,13.4,2.1,0.0002,0.5344,0,0,150,488.79,Low Risk
+EMP_0042,Engineering,DevOps Engineer,35,13.3,2.0,0.0002,0.5308,0,0,145,378.45,Low Risk
+EMP_0080,HR,Recruiter,34,13.3,1.9,0.0004,0.5332,0,0,224,811.3,Low Risk
+EMP_0045,IT_Admin,System Administrator,35,13.3,1.5,0.0005,0.5304,0,0,123,498.71,Low Risk
+EMP_0058,Operations,Support Engineer,34,13.2,3.1,0.0006,0.526,0,0,268,600.76,Low Risk
+EMP_0006,Engineering,DevOps Engineer,34,13.2,2.6,0.0006,0.5254,0,0,169,615.56,Low Risk
+EMP_0039,IT_Admin,System Administrator,37,13.2,2.2,0.0008,0.5175,0,0,83,806.86,Low Risk
+EMP_0108,Engineering,Software Engineer,33,13.2,1.9,0.0003,0.5268,0,0,265,341.53,Low Risk
+EMP_0060,Engineering,Software Engineer,33,13.2,1.9,0.0003,0.5284,0,0,89,414.52,Low Risk
+EMP_0118,Operations,Operations Lead,34,12.9,2.8,0.0006,0.5144,0,0,219,208.85,Low Risk
+EMP_0032,HR,Recruiter,36,12.9,2.3,0.0009,0.5128,0,0,177,296.34,Low Risk
+EMP_0101,Sales,Sales Analyst,35,12.9,1.9,0.0003,0.5168,0,0,185,462.09,Low Risk
+EMP_0084,Engineering,DevOps Engineer,37,12.8,2.5,0.0004,0.5109,0,0,284,244.05,Low Risk
+EMP_0062,HR,Recruiter,37,12.8,2.4,0.0003,0.5128,0,0,217,189.8,Low Risk
+EMP_0073,Finance,Financial Analyst,36,12.8,2.2,0.0003,0.5106,0,0,122,691.88,Low Risk
+EMP_0083,Sales,Account Executive,35,12.8,2.1,0.0004,0.5111,0,0,96,648.67,Low Risk
+EMP_0082,Operations,Operations Lead,36,12.8,1.9,0.0004,0.511,0,0,165,197.3,Low Risk
+EMP_0057,IT_Admin,System Administrator,35,12.7,2.8,0.0006,0.5085,0,0,129,326.11,Low Risk
+EMP_0044,HR,Recruiter,34,12.7,2.3,0.0008,0.5083,0,0,99,620.23,Low Risk
+EMP_0071,Sales,Sales Analyst,34,12.7,2.0,0.0004,0.5067,0,0,143,311.76,Low Risk
+EMP_0040,Operations,Operations Lead,34,12.7,1.5,0.0004,0.5077,0,0,217,192.66,Low Risk
+EMP_0023,Sales,Account Executive,33,12.6,3.3,0.0004,0.5015,0,0,246,477.76,Low Risk
+EMP_0041,Sales,Account Executive,36,12.6,3.2,0.0004,0.5048,0,0,248,447.85,Low Risk
+EMP_0066,Engineering,Software Engineer,35,12.6,1.4,0.0004,0.5014,0,0,96,196.74,Low Risk
+EMP_0034,Operations,Operations Lead,35,12.5,1.4,0.0005,0.5009,0,0,209,447.32,Low Risk
+EMP_0087,IT_Admin,Security Analyst,35,12.2,2.1,0.0005,0.4859,0,0,176,630.12,Low Risk
+EMP_0051,IT_Admin,Security Analyst,37,11.6,3.2,0.002,0.3692,0,0,329,727.47,Low Risk
+EMP_0050,HR,HR Coordinator,33,11.5,2.3,0.0004,0.4613,0,0,265,265.63,Low Risk
+EMP_0017,Sales,Sales Analyst,35,8.0,1.8,0.0004,0.3198,0,0,103,220.88,Low Risk
+EMP_0113,Sales,Account Executive,35,6.7,1.8,0.0003,0.2661,0,0,67,463.89,Low Risk
+EMP_0011,Sales,Sales Analyst,33,4.1,1.4,0.0003,0.1646,0,0,160,244.42,Low Risk

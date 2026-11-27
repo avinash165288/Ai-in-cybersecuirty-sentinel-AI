@@ -1,0 +1,406 @@
+{
+  "engineered_features": [
+    "after_hours_ratio",
+    "confidential_file_ratio",
+    "download_to_access_ratio",
+    "attachment_per_email",
+    "mb_per_download",
+    "off_hours_deviation",
+    "exfil_risk_composite"
+  ],
+  "categorical_features": [
+    "department",
+    "role"
+  ],
+  "selected_features": [
+    "confidential_files_accessed",
+    "off_hours_deviation",
+    "avg_login_hour",
+    "after_hours_login_count",
+    "data_transferred_mb",
+    "file_downloads",
+    "confidential_file_ratio",
+    "http_suspicious_domain_visits",
+    "after_hours_ratio",
+    "files_accessed",
+    "exfil_risk_composite",
+    "download_to_access_ratio",
+    "usb_connect_count",
+    "external_emails_sent",
+    "email_attachments_count",
+    "attachment_per_email"
+  ],
+  "total_candidate_features": 41,
+  "selected_count": 16,
+  "ranking": [
+    {
+      "feature": "confidential_files_accessed",
+      "mutual_info_score": 0.06183,
+      "rfe_rank": 1,
+      "rfe_selected": true,
+      "mi_norm": 1.0,
+      "rfe_norm": 1.0,
+      "consensus_score": 1.0
+    },
+    {
+      "feature": "off_hours_deviation",
+      "mutual_info_score": 0.05345,
+      "rfe_rank": 1,
+      "rfe_selected": true,
+      "mi_norm": 0.8644670871745107,
+      "rfe_norm": 1.0,
+      "consensus_score": 0.9322
+    },
+    {
+      "feature": "avg_login_hour",
+      "mutual_info_score": 0.05343,
+      "rfe_rank": 1,
+      "rfe_selected": true,
+      "mi_norm": 0.8641436196021348,
+      "rfe_norm": 1.0,
+      "consensus_score": 0.9321
+    },
+    {
+      "feature": "after_hours_login_count",
+      "mutual_info_score": 0.05123,
+      "rfe_rank": 1,
+      "rfe_selected": true,
+      "mi_norm": 0.8285621866407892,
+      "rfe_norm": 1.0,
+      "consensus_score": 0.9143
+    },
+    {
+      "feature": "data_transferred_mb",
+      "mutual_info_score": 0.04915,
+      "rfe_rank": 1,
+      "rfe_selected": true,
+      "mi_norm": 0.7949215591136988,
+      "rfe_norm": 1.0,
+      "consensus_score": 0.8975
+    },
+    {
+      "feature": "file_downloads",
+      "mutual_info_score": 0.04855,
+      "rfe_rank": 1,
+      "rfe_selected": true,
+      "mi_norm": 0.7852175319424228,
+      "rfe_norm": 1.0,
+      "consensus_score": 0.8926
+    },
+    {
+      "feature": "confidential_file_ratio",
+      "mutual_info_score": 0.04825,
+      "rfe_rank": 1,
+      "rfe_selected": true,
+      "mi_norm": 0.7803655183567847,
+      "rfe_norm": 1.0,
+      "consensus_score": 0.8902
+    },
+    {
+      "feature": "http_suspicious_domain_visits",
+      "mutual_info_score": 0.04749,
+      "rfe_rank": 1,
+      "rfe_selected": true,
+      "mi_norm": 0.7680737506065016,
+      "rfe_norm": 1.0,
+      "consensus_score": 0.884
+    },
+    {
+      "feature": "after_hours_ratio",
+      "mutual_info_score": 0.03263,
+      "rfe_rank": 1,
+      "rfe_selected": true,
+      "mi_norm": 0.5277373443312308,
+      "rfe_norm": 1.0,
+      "consensus_score": 0.7639
+    },
+    {
+      "feature": "files_accessed",
+      "mutual_info_score": 0.02916,
+      "rfe_rank": 1,
+      "rfe_selected": true,
+      "mi_norm": 0.4716157205240174,
+      "rfe_norm": 1.0,
+      "consensus_score": 0.7358
+    },
+    {
+      "feature": "exfil_risk_composite",
+      "mutual_info_score": 0.02865,
+      "rfe_rank": 1,
+      "rfe_selected": true,
+      "mi_norm": 0.46336729742843275,
+      "rfe_norm": 1.0,
+      "consensus_score": 0.7317
+    },
+    {
+      "feature": "download_to_access_ratio",
+      "mutual_info_score": 0.02765,
+      "rfe_rank": 1,
+      "rfe_selected": true,
+      "mi_norm": 0.4471939188096393,
+      "rfe_norm": 1.0,
+      "consensus_score": 0.7236
+    },
+    {
+      "feature": "usb_connect_count",
+      "mutual_info_score": 0.02293,
+      "rfe_rank": 8,
+      "rfe_selected": false,
+      "mi_norm": 0.37085557172893413,
+      "rfe_norm": 0.825,
+      "consensus_score": 0.5979
+    },
+    {
+      "feature": "external_emails_sent",
+      "mutual_info_score": 0.01861,
+      "rfe_rank": 6,
+      "rfe_selected": false,
+      "mi_norm": 0.3009865760957464,
+      "rfe_norm": 0.875,
+      "consensus_score": 0.588
+    },
+    {
+      "feature": "email_attachments_count",
+      "mutual_info_score": 0.02119,
+      "rfe_rank": 11,
+      "rfe_selected": false,
+      "mi_norm": 0.34271389293223353,
+      "rfe_norm": 0.75,
+      "consensus_score": 0.5464
+    },
+    {
+      "feature": "attachment_per_email",
+      "mutual_info_score": 0.00634,
+      "rfe_rank": 2,
+      "rfe_selected": false,
+      "mi_norm": 0.10253922044315057,
+      "rfe_norm": 0.975,
+      "consensus_score": 0.5388
+    },
+    {
+      "feature": "department_Operations",
+      "mutual_info_score": 0.00271,
+      "rfe_rank": 1,
+      "rfe_selected": true,
+      "mi_norm": 0.043829856056930294,
+      "rfe_norm": 1.0,
+      "consensus_score": 0.5219
+    },
+    {
+      "feature": "login_count",
+      "mutual_info_score": 0.00603,
+      "rfe_rank": 4,
+      "rfe_selected": false,
+      "mi_norm": 0.09752547307132459,
+      "rfe_norm": 0.925,
+      "consensus_score": 0.5113
+    },
+    {
+      "feature": "mb_per_download",
+      "mutual_info_score": 0.0006,
+      "rfe_rank": 1,
+      "rfe_selected": true,
+      "mi_norm": 0.009704027171276079,
+      "rfe_norm": 1.0,
+      "consensus_score": 0.5049
+    },
+    {
+      "feature": "session_duration_hours",
+      "mutual_info_score": 0.0,
+      "rfe_rank": 1,
+      "rfe_selected": true,
+      "mi_norm": 0.0,
+      "rfe_norm": 1.0,
+      "consensus_score": 0.5
+    },
+    {
+      "feature": "role_Operations Lead",
+      "mutual_info_score": 0.0,
+      "rfe_rank": 1,
+      "rfe_selected": true,
+      "mi_norm": 0.0,
+      "rfe_norm": 1.0,
+      "consensus_score": 0.5
+    },
+    {
+      "feature": "department_Engineering",
+      "mutual_info_score": 0.00474,
+      "rfe_rank": 5,
+      "rfe_selected": false,
+      "mi_norm": 0.07666181465308103,
+      "rfe_norm": 0.9,
+      "consensus_score": 0.4883
+    },
+    {
+      "feature": "role_HR Coordinator",
+      "mutual_info_score": 0.0,
+      "rfe_rank": 3,
+      "rfe_selected": false,
+      "mi_norm": 0.0,
+      "rfe_norm": 0.95,
+      "consensus_score": 0.475
+    },
+    {
+      "feature": "role_Payroll Specialist",
+      "mutual_info_score": 0.00203,
+      "rfe_rank": 7,
+      "rfe_selected": false,
+      "mi_norm": 0.032831958596150734,
+      "rfe_norm": 0.85,
+      "consensus_score": 0.4414
+    },
+    {
+      "feature": "department_Finance",
+      "mutual_info_score": 0.0,
+      "rfe_rank": 9,
+      "rfe_selected": false,
+      "mi_norm": 0.0,
+      "rfe_norm": 0.8,
+      "consensus_score": 0.4
+    },
+    {
+      "feature": "role_Account Executive",
+      "mutual_info_score": 0.0,
+      "rfe_rank": 10,
+      "rfe_selected": false,
+      "mi_norm": 0.0,
+      "rfe_norm": 0.775,
+      "consensus_score": 0.3875
+    },
+    {
+      "feature": "department_HR",
+      "mutual_info_score": 0.00142,
+      "rfe_rank": 12,
+      "rfe_selected": false,
+      "mi_norm": 0.022966197638686722,
+      "rfe_norm": 0.725,
+      "consensus_score": 0.374
+    },
+    {
+      "feature": "failed_login_attempts",
+      "mutual_info_score": 0.00671,
+      "rfe_rank": 16,
+      "rfe_selected": false,
+      "mi_norm": 0.10852337053210415,
+      "rfe_norm": 0.625,
+      "consensus_score": 0.3668
+    },
+    {
+      "feature": "role_Accountant",
+      "mutual_info_score": 0.00187,
+      "rfe_rank": 13,
+      "rfe_selected": false,
+      "mi_norm": 0.03024421801714378,
+      "rfe_norm": 0.7,
+      "consensus_score": 0.3651
+    },
+    {
+      "feature": "department_Sales",
+      "mutual_info_score": 0.0,
+      "rfe_rank": 14,
+      "rfe_selected": false,
+      "mi_norm": 0.0,
+      "rfe_norm": 0.675,
+      "consensus_score": 0.3375
+    },
+    {
+      "feature": "department_IT_Admin",
+      "mutual_info_score": 0.0,
+      "rfe_rank": 15,
+      "rfe_selected": false,
+      "mi_norm": 0.0,
+      "rfe_norm": 0.65,
+      "consensus_score": 0.325
+    },
+    {
+      "feature": "role_System Administrator",
+      "mutual_info_score": 0.00262,
+      "rfe_rank": 17,
+      "rfe_selected": false,
+      "mi_norm": 0.04237425198123888,
+      "rfe_norm": 0.6,
+      "consensus_score": 0.3212
+    },
+    {
+      "feature": "role_Recruiter",
+      "mutual_info_score": 0.0,
+      "rfe_rank": 18,
+      "rfe_selected": false,
+      "mi_norm": 0.0,
+      "rfe_norm": 0.575,
+      "consensus_score": 0.2875
+    },
+    {
+      "feature": "role_Security Analyst",
+      "mutual_info_score": 0.0,
+      "rfe_rank": 19,
+      "rfe_selected": false,
+      "mi_norm": 0.0,
+      "rfe_norm": 0.55,
+      "consensus_score": 0.275
+    },
+    {
+      "feature": "role_Support Engineer",
+      "mutual_info_score": 0.00093,
+      "rfe_rank": 20,
+      "rfe_selected": false,
+      "mi_norm": 0.015041242115477924,
+      "rfe_norm": 0.525,
+      "consensus_score": 0.27
+    },
+    {
+      "feature": "role_DevOps Engineer",
+      "mutual_info_score": 0.00046,
+      "rfe_rank": 21,
+      "rfe_selected": false,
+      "mi_norm": 0.0074397541646449945,
+      "rfe_norm": 0.5,
+      "consensus_score": 0.2537
+    },
+    {
+      "feature": "role_Sales Analyst",
+      "mutual_info_score": 0.00185,
+      "rfe_rank": 22,
+      "rfe_selected": false,
+      "mi_norm": 0.029920750444767913,
+      "rfe_norm": 0.475,
+      "consensus_score": 0.2525
+    },
+    {
+      "feature": "role_Software Engineer",
+      "mutual_info_score": 0.00353,
+      "rfe_rank": 24,
+      "rfe_selected": false,
+      "mi_norm": 0.057092026524340936,
+      "rfe_norm": 0.42500000000000004,
+      "consensus_score": 0.241
+    },
+    {
+      "feature": "weekend_activity_flag",
+      "mutual_info_score": 0.0,
+      "rfe_rank": 23,
+      "rfe_selected": false,
+      "mi_norm": 0.0,
+      "rfe_norm": 0.44999999999999996,
+      "consensus_score": 0.225
+    },
+    {
+      "feature": "role_Financial Analyst",
+      "mutual_info_score": 0.0,
+      "rfe_rank": 25,
+      "rfe_selected": false,
+      "mi_norm": 0.0,
+      "rfe_norm": 0.4,
+      "consensus_score": 0.2
+    },
+    {
+      "feature": "role_QA Analyst",
+      "mutual_info_score": 0.0,
+      "rfe_rank": 26,
+      "rfe_selected": false,
+      "mi_norm": 0.0,
+      "rfe_norm": 0.375,
+      "consensus_score": 0.1875
+    }
+  ]
+}
