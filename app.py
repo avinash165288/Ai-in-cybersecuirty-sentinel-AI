@@ -38,7 +38,6 @@ with st.sidebar:
 
 pages = [
     st.Page("pages/dashboard.py", title="Overview Dashboard", icon="📊", default=True),
-    st.Page("pages/employee_analysis.py", title="Employee Behaviour", icon="👤"),
     st.Page("pages/threat_detection.py", title="Threat Detection (CSV)", icon="🚨"),
     st.Page("pages/model_performance.py", title="AI Model Performance", icon="📈"),
     st.Page("pages/explainable_ai.py", title="Explainable AI (SHAP/LIME)", icon="🧠"),
