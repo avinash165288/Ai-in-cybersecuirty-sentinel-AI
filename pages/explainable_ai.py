@@ -122,7 +122,13 @@ with col_lime:
 
 with col_local_shap:
     st.markdown("#### Local SHAP Feature Contributions")
-    local_shap_df = explain_instance_shap(tree_model, X_sel[0], selected_features, top_n=8)
+    local_shap_df = explain_instance_shap(
+        tree_model,
+        X_sel[0],
+        selected_features,
+        top_n=8,
+        background_data=feat_bundle["X_train_background"],
+    )
     fig_lshap = px.bar(
         local_shap_df.iloc[::-1],
         x="shap_contribution",

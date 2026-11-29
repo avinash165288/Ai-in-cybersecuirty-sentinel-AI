@@ -3,3 +3,6 @@ __pycache__/
 *.py[cod]
 .pytest_cache/
 .streamlit/secrets.toml
+products-dashboard/node_modules/
+products-dashboard/dist/
+products-dashboard/.vite/

@@ -30,7 +30,7 @@ def compute_global_shap(
     ensure_project_directories()
     X_df = pd.DataFrame(X_sample, columns=feature_names)
 
-    explainer = shap.TreeExplainer(tree_model)
+    explainer = _make_tree_explainer(tree_model)
     shap_values = explainer.shap_values(X_df)
 
     # Handle binary/multiclass return shapes across SHAP versions & RF/XGBoost
@@ -101,12 +101,25 @@ def explain_instance_shap(
     X_instance: np.ndarray,
     feature_names: list[str],
     top_n: int = 8,
+    background_data: np.ndarray | None = None,
 ) -> pd.DataFrame:
     """Compute per-feature SHAP contributions for a single employee activity row."""
     row_2d = np.asarray(X_instance, dtype=float).reshape(1, -1)
     X_df = pd.DataFrame(row_2d, columns=feature_names)
-    explainer = shap.TreeExplainer(tree_model)
-    shap_values = explainer.shap_values(X_df)
+    try:
+        explainer = _make_tree_explainer(tree_model)
+        shap_values = explainer.shap_values(X_df)
+    except ValueError:
+        if background_data is None:
+            raise
+        # SHAP's XGBoost parser in older releases cannot read XGBoost 3's
+        # vector-valued base_score. KernelExplainer avoids that parser while
+        # still explaining predictions from the same fitted classifier.
+        background = np.asarray(background_data, dtype=float)
+        if len(background) > 100:
+            background = background[np.linspace(0, len(background) - 1, 100, dtype=int)]
+        explainer = shap.KernelExplainer(tree_model.predict_proba, background)
+        shap_values = explainer.shap_values(row_2d)
 
     if isinstance(shap_values, list):
         vals = np.asarray(shap_values[1] if len(shap_values) > 1 else shap_values[0]).ravel()
@@ -123,6 +136,33 @@ def explain_instance_shap(
         }
     ).sort_values("abs_impact", ascending=False)
     return df.head(top_n).reset_index(drop=True)
+
+
+def _make_tree_explainer(tree_model: Any) -> shap.TreeExplainer:
+    """Build a TreeExplainer, normalizing XGBoost 3.x vector base scores for SHAP.
+
+    XGBoost 3 serializes even a single base score as a one-element vector (for
+    example ``[4.9999928E-1]``). SHAP releases that expect a scalar reject that
+    representation while loading the model. Normalize only a temporary copy
+    of the serialized booster; the saved model used for predictions is untouched.
+    """
+    get_booster = getattr(tree_model, "get_booster", None)
+    if callable(get_booster):
+        import xgboost as xgb
+
+        booster = get_booster()
+        model_json = json.loads(booster.save_raw(raw_format="json"))
+        params = model_json.get("learner", {}).get("learner_model_param", {})
+        base_score = params.get("base_score")
+        if isinstance(base_score, str) and base_score.startswith("[") and base_score.endswith("]"):
+            values = json.loads(base_score)
+            if len(values) == 1:
+                params["base_score"] = format(float(values[0]), ".17g")
+                normalized_booster = xgb.Booster()
+                normalized_booster.load_model(bytearray(json.dumps(model_json).encode("utf-8")))
+                return shap.TreeExplainer(normalized_booster)
+
+    return shap.TreeExplainer(tree_model)
 
 
 def create_lime_explainer(

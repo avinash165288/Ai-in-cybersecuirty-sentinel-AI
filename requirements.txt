@@ -16,15 +16,16 @@ joblib>=1.4.0
 tensorflow>=2.16.0,<2.19.0
 
 # Explainable AI
-shap>=0.46.0
+shap>=0.46.0,<0.49.0
 lime>=0.2.0.1
 
 # Visualization & Dashboard
-streamlit>=1.38.0
+streamlit>=1.38.0,<1.42.0
 # PyArrow 20+ requires NumPy 2, which conflicts with TensorFlow 2.17's NumPy <2 ABI.
 pyarrow>=14.0.2,<20.0.0
 plotly>=5.22.0
 matplotlib>=3.9.0
+Pillow>=10.0.0,<12.0.0
 seaborn>=0.13.0
 
 # Testing & Utilities
